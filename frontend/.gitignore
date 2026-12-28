@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.sites-runtime/
+*.log
+*.tsbuildinfo
+.env*
+.vite/
+
+build-client/
+
+vercel-demo/

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a1011" />
+    <link rel="icon" type="image/svg+xml" href="./mark.svg" />
+    <title>Thirdline — Football Intelligence</title>
+    <style>
+      body {
+        margin: 0;
+        background: #0a1011;
+        color: #f3f6ee;
+      }
+      #boot {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        z-index: 100;
+        background: #0a1011;
+        pointer-events: none;
+      }
+      #boot img {
+        width: 66px;
+        animation: pulse 0.65s infinite alternate;
+      }
+      #boot div {
+        display: grid;
+        gap: 26px;
+        justify-items: center;
+      }
+      #boot i {
+        width: 152px;
+        height: 2px;
+        background: #233132;
+        overflow: hidden;
+      }
+      #boot i:after {
+        content: '';
+        display: block;
+        width: 100%;
+        height: 100%;
+        background: #c3f652;
+        transform-origin: left;
+        animation: load 0.85s cubic-bezier(0.3, 0.4, 0.15, 1) both;
+      }
+      @keyframes pulse {
+        from {
+          opacity: 0.42;
+          transform: translateX(-4px);
+        }
+        to {
+          opacity: 1;
+          transform: translateX(4px);
+        }
+      }
+      @keyframes load {
+        from {
+          transform: scaleX(0);
+        }
+        to {
+          transform: scaleX(1);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #boot {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="boot" aria-hidden="true">
+      <div><img src="./mark.svg" alt="" /><i></i></div>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

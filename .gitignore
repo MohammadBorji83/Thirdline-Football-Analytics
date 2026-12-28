@@ -1,0 +1,27 @@
+# Local secrets and configuration
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+.vscode/
+**/.openai/
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/node_modules/
+**/dist/
+**/build-client/
+**/vercel-demo/
+**/.vite/
+**/.sites-runtime/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+data/raw/
+data/processed/
+data/last_run.json
+frontend/worker/agent.json
+frontend/public/crests/

@@ -1,0 +1,591 @@
+@media (min-width: 961px) {
+  nav a {
+    padding-inline: clamp(7px, 1.05vw, 19px);
+    font-size: clamp(0.8rem, 1.08vw, 0.96rem);
+  }
+}
+@media (min-width: 961px) and (max-width: 1110px) {
+  .header .sampleBadge,
+  .header .headLink {
+    display: none;
+  }
+}
+@media (max-width: 960px) {
+  nav.open {
+    max-height: calc(100dvh - 70px);
+    overflow-y: auto;
+  }
+}
+img.crest {
+  object-fit: contain;
+  display: block;
+  aspect-ratio: 1;
+  border: 0;
+  border-radius: 0;
+  height: auto;
+  filter: drop-shadow(0 1px 2px #0005);
+}
+.crest.fallback {
+  color: var(--club);
+}
+.shortcuts .topThree,
+.shortcuts .miniLeader,
+.featureClub,
+.rankLink,
+.formSummary,
+.honour small,
+.medalist,
+.balanceNumbers > div,
+.scoreLine,
+.scoreLine > div,
+.rival h3 {
+  display: flex;
+  align-items: center;
+}
+.shortcuts .topThree {
+  gap: 16px;
+  margin-top: 8px;
+}
+.shortcuts .miniLeader {
+  margin: 0;
+  gap: 6px;
+  color: var(--fg);
+  font-weight: 650;
+}
+.shortcuts .crest {
+  width: 26px;
+}
+.featureClub {
+  gap: 10px;
+}
+.teamPanel,
+.honour,
+.rival {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(
+      ellipse at 0% 50%,
+      color-mix(in srgb, var(--club) 17%, transparent),
+      transparent 72%
+    ),
+    var(--panel);
+}
+[dir='rtl'] :is(.teamPanel, .honour, .rival) {
+  background:
+    radial-gradient(
+      ellipse at 100% 50%,
+      color-mix(in srgb, var(--club) 17%, transparent),
+      transparent 72%
+    ),
+    var(--panel);
+}
+.teamPanel:before,
+.honour:before,
+.rival:before {
+  content: '';
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  width: 4px;
+  background: linear-gradient(to bottom, var(--club) 76%, var(--trim) 76%);
+  z-index: -1;
+}
+.teamPanel .crest {
+  width: 52px;
+}
+.formSummary {
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.rankLink {
+  gap: 8px;
+  font-size: 0.83rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+.rankLink bdi {
+  font-size: 1.04rem;
+  color: var(--lime);
+}
+.pickerRow:hover {
+  background: color-mix(in srgb, var(--club) 12%, var(--panel));
+}
+.pickerRow .crest,
+.club .crest {
+  transition: transform 0.24s;
+}
+:is(.pickerRow, .club, .honour, .rival):hover .crest {
+  transform: scale(1.09);
+}
+.honours {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.honour {
+  text-align: start;
+  padding: 20px 24px;
+  transition:
+    transform 0.22s,
+    border-color 0.22s;
+}
+.honour:after,
+.rival:after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset-block: -40%;
+  inset-inline-end: 7%;
+  width: 18%;
+  transform: skew(-22deg);
+  background: var(--club);
+  opacity: 0.055;
+  box-shadow: 28px 0 0 -12px var(--club);
+}
+.honour:hover,
+.rival:hover {
+  border-color: var(--club);
+  transform: translateY(-2px);
+}
+.honour small {
+  gap: 8px;
+  font-size: 0.79rem;
+  letter-spacing: 0.04em;
+  font-weight: 650;
+  text-transform: uppercase;
+}
+.honour svg {
+  width: 17px;
+  height: 17px;
+  color: var(--muted);
+}
+.honour small svg {
+  color: var(--lime);
+}
+.medalist {
+  gap: 16px;
+  margin-top: 20px;
+}
+.medalist .crest {
+  width: clamp(44px, 4.2vw, 66px);
+  transition: transform 0.25s ease;
+}
+.medalist h3,
+.rival h3 {
+  font-size: clamp(1.04rem, 1.55vw, 1.5rem);
+  line-height: 1.2;
+}
+.medalist span {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.83rem;
+}
+.medalist b {
+  color: var(--fg);
+}
+.leaguePanel {
+  padding-bottom: 18px;
+}
+.leaguePanel table {
+  font-variant-numeric: tabular-nums;
+}
+.leaguePanel .tableBox {
+  margin-block: 4px 14px;
+}
+.leagueTable :is(td, th) {
+  padding: 11px 9px;
+  text-align: center;
+}
+.leagueTable :is(td, th):nth-child(2) {
+  text-align: start;
+  width: 29%;
+}
+.leagueTable th[aria-sort],
+.rankingValue,
+.leagueTable sup,
+.leagueTable .withLogo:hover {
+  color: var(--lime);
+}
+.leagueTable td:first-child {
+  width: 46px;
+  color: var(--muted);
+}
+.leagueTable .withLogo {
+  font-size: 0.92rem;
+  font-weight: 600;
+  gap: 12px;
+  white-space: normal;
+  text-align: start;
+}
+.leagueTable .crest {
+  width: 29px;
+}
+.leagueTable td.rankingValue {
+  font-weight: 750;
+  background: #b8ff480a;
+}
+.leagueTable .form {
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 4px;
+}
+.leagueTable .form i {
+  min-width: 23px;
+  height: 23px;
+  font-size: 0.72rem;
+  border-radius: 5px;
+}
+.leagueTable .selectedRow {
+  background: color-mix(in srgb, var(--club) 10%, var(--panel));
+}
+.leagueTable .selectedRow td:first-child {
+  border-inline-start: 3px solid var(--club);
+}
+.leagueTable td:nth-child(2) {
+  min-width: 196px;
+}
+.leaguePanel p:not(.eyebrow) {
+  font-size: 0.82rem;
+  margin-top: 10px;
+}
+.leaguePanel .deductions {
+  color: var(--lime) !important;
+}
+.rivals {
+  display: grid;
+  grid-template-columns: 1fr 54px 1fr;
+  align-items: stretch;
+}
+.rival {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  padding: 24px 12px;
+  gap: 8px;
+  transition:
+    transform 0.23s,
+    border-color 0.23s;
+}
+.rival:nth-child(2) {
+  grid-column: 3;
+  grid-row: 1;
+}
+.rival:nth-child(2):before {
+  inset-inline-start: auto;
+  inset-inline-end: 0;
+}
+.rival .crest {
+  width: clamp(66px, 6.7vw, 98px);
+  margin-bottom: 8px;
+  transition: transform 0.26s ease;
+}
+.rival h3 {
+  justify-content: center;
+  gap: 7px;
+}
+.rival h3 svg {
+  color: var(--muted);
+  width: 18px;
+}
+.swap {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  justify-self: center;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--lime);
+}
+.swap:hover {
+  background: #283736;
+}
+.swap svg {
+  width: 18px;
+}
+.balance {
+  padding: 18px 8px 0;
+}
+.balanceTitle {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.87rem;
+}
+.splitBar,
+.balanceNumbers {
+  display: flex;
+  gap: 4px;
+}
+.splitBar {
+  margin: 14px 0;
+  border-radius: 5px;
+  height: 10px;
+  overflow: hidden;
+}
+.splitBar i {
+  transform-origin: left;
+  animation: stretchBar 0.6s ease-out;
+}
+@keyframes stretchBar {
+  from {
+    transform: scaleX(0);
+  }
+}
+.balanceNumbers > div {
+  flex: 1;
+  gap: 9px;
+}
+.balanceNumbers strong {
+  font-size: 1.6rem;
+  line-height: 1.1;
+}
+.balanceNumbers > div:nth-child(2) {
+  justify-content: center;
+}
+.balanceNumbers > div:last-child {
+  justify-content: end;
+  flex-direction: row-reverse;
+  justify-content: flex-start;
+}
+.meeting {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr) 110px;
+  gap: 8px;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  padding: 16px 0;
+}
+.meeting time,
+.meeting small {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+.meeting small {
+  text-align: end;
+}
+.meetings .spread {
+  margin-bottom: 10px;
+}
+.scoreLine {
+  direction: ltr;
+  gap: 18px;
+}
+.scoreLine > div {
+  flex: 1;
+  gap: 12px;
+  font-weight: 500;
+  line-height: 1.28;
+  color: var(--muted);
+}
+.scoreLine > div:first-child {
+  justify-content: flex-end;
+  text-align: right;
+}
+.scoreLine > div.victor {
+  font-weight: 700;
+  color: var(--fg);
+}
+.scoreLine b {
+  border-radius: 7px;
+  background: #1f3031;
+  text-align: center;
+  min-width: 74px;
+  padding: 7px 10px;
+  font-size: 1rem;
+}
+.scoreLine .crest {
+  width: 32px;
+}
+.showOlder {
+  margin: 20px auto 0;
+}
+.noMeeting {
+  text-align: center;
+  padding: 24px 0 4px;
+}
+@media (max-width: 950px) {
+  .honour {
+    padding: 15px;
+  }
+  .honour small {
+    font-size: 0.7rem;
+  }
+  .medalist {
+    gap: 8px;
+  }
+  .honour .spread > svg {
+    display: none;
+  }
+  .leagueTable :is(td, th) {
+    padding: 10px 6px;
+  }
+  .meeting {
+    grid-template-columns: 90px minmax(0, 1fr) 70px;
+  }
+}
+@media (max-width: 760px) {
+  .honours {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .honour {
+    display: grid;
+    grid-template-columns: 40% 1fr;
+    align-items: center;
+    padding: 10px 14px;
+  }
+  .medalist {
+    margin: 0;
+    gap: 10px;
+  }
+  .medalist h3 {
+    font-size: 0.9rem;
+  }
+  .medalist span {
+    margin: 2px 0 0;
+    font-size: 0.77rem;
+  }
+  .medalist .crest {
+    width: 34px;
+  }
+  .honour small {
+    font-size: 0.74rem;
+    letter-spacing: 0;
+  }
+  .honour small svg {
+    width: 15px;
+  }
+  .workHeader .controls.competitionTools {
+    display: flex;
+    justify-content: space-between;
+  }
+  .leaguePanel.panel,
+  .headPanel.panel {
+    padding: 14px;
+  }
+  .leaguePanel .seg {
+    max-width: 100%;
+    justify-content: space-between;
+    gap: 2px;
+  }
+  .leaguePanel .seg button {
+    padding: 7px 8px;
+    font-size: 0.76rem;
+  }
+  .leagueTable {
+    min-width: 750px;
+  }
+  .leagueTable td:nth-child(2),
+  .leagueTable th:nth-child(2) {
+    position: sticky;
+    inset-inline-start: 0;
+    background: #111b1d;
+    min-width: 135px;
+    width: 144px;
+    z-index: 1;
+  }
+  .leagueTable .withLogo {
+    font-size: 0.79rem;
+    gap: 7px;
+    line-height: 1.2;
+  }
+  .leagueTable .crest {
+    width: 23px;
+  }
+  .leagueTable :is(th, td):last-child {
+    padding-inline-end: 12px;
+  }
+  .rivals {
+    grid-template-columns: 1fr 36px 1fr;
+  }
+  .swap {
+    width: 30px;
+    height: 30px;
+  }
+  .rival {
+    padding: 15px 7px;
+    grid-template-rows: auto 1fr auto;
+  }
+  .rival h3 {
+    font-size: 0.88rem;
+    gap: 1px;
+    overflow-wrap: anywhere;
+    line-height: 1.4;
+  }
+  .rival h3 svg {
+    width: 13px;
+  }
+  .rival .crest {
+    width: 52px;
+  }
+  .rival small,
+  .balanceNumbers span {
+    font-size: 0.72rem;
+  }
+  .balanceNumbers strong {
+    font-size: 1.2rem;
+  }
+  .balanceNumbers > div {
+    gap: 5px;
+  }
+  .balance {
+    padding-inline: 0;
+  }
+  .meeting {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 12px;
+  }
+  .meeting time,
+  .meeting small {
+    font-size: 0.75rem;
+  }
+  .scoreLine {
+    grid-row: 2;
+    grid-column: 1/-1;
+    gap: 8px;
+  }
+  .scoreLine > div {
+    font-size: 0.78rem;
+    gap: 6px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .scoreLine b {
+    min-width: 50px;
+    padding: 6px;
+    font-size: 0.86rem;
+  }
+  .scoreLine .crest {
+    width: 23px;
+  }
+  .selectedClub .controls .btn {
+    flex: auto;
+  }
+}
+
+.meeting time {
+  justify-self: start;
+}
+.meeting > small {
+  justify-self: end;
+}
+@media (max-width: 760px) {
+  .leagueTable :is(td, th):nth-child(2) {
+    width: 132px;
+    min-width: 126px;
+  }
+  .leaguePanel .seg {
+    flex-wrap: wrap;
+  }
+  .leaguePanel .seg button {
+    padding-inline: 6px;
+  }
+}

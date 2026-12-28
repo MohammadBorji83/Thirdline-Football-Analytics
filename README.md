@@ -10,7 +10,7 @@
 
 Thirdline یک پروژه نمونه‌کار فول‌استک برای تبدیل داده مسابقات فوتبال به بینش قابل بررسی است. این پروژه بازطراحی و توسعه‌ی Football Team Search است؛ از یک ابزار ساده جست‌وجوی تیم‌ها به داشبورد تحلیل آماری، مقایسه تیم‌ها، داده‌کاوی و خط پردازش خودکار داده در Python تبدیل شده است.
 
-> وضعیت انتشار: این مستندات نسخه توسعه‌ی محلیِ بررسی‌شده را معرفی می‌کنند. سورس و نمونه داده مجاز برای بازنشر در حال آماده‌سازی‌اند؛ لینک دموی عمومی پس از انتشار اضافه می‌شود.
+> وضعیت انتشار: سورس پروژه و فایل طراحی در این ریپازیتوری قرار دارند. آرشیو مسابقات و نشان‌های باشگاهی که حق بازنشرشان تأیید نشده است عمداً در ریپو قرار نگرفته‌اند؛ اجرای دموی Vercel به یک آرشیو داده و دارایی‌های بصری مجاز نیاز دارد.
 
 ## امکانات
 
@@ -80,7 +80,7 @@ npm ci
 npm run build:demo
 ```
 
-پوشه خروجی `vercel-demo` را با یک سرور فایل استاتیک اجرا کنید. فایل `worker/agent.json` باید شامل نمونه داده‌ای باشد که اجازه استفاده و بازنشر آن وجود دارد.
+پوشه خروجی `vercel-demo` را با یک سرور فایل استاتیک اجرا کنید. فایل `worker/agent.json` باید شامل نمونه داده‌ای باشد که اجازه استفاده و بازنشر آن وجود دارد. برای نمایش نشان باشگاه‌ها نیز دارایی‌های دارای مجوز را در `frontend/public/crests/` قرار دهید. تست‌های وابسته به داده و نشان‌ها بعد از آماده بودن این فایل‌ها قابل تکرارند.
 
 تنظیمات Vercel برای ریپازیتوری کامل: Framework = Vite، Root Directory = `frontend`، Build Command = `npm run build:demo` و Output Directory = `vercel-demo`. در این حالت API و دیتابیس ابری لازم نیستند؛ اجرای DataScout و به‌روزرسانی داده در دمو غیرفعال است.
 
@@ -113,7 +113,7 @@ python -m backend.dashboard
 
 Thirdline is a bilingual football analytics portfolio project. It reimagines the original [Football Team Search](https://github.com/MohammadBorji83/football-team-search) as a data-driven dashboard with club comparison, standings, head-to-head analysis, data mining and an automated Python data pipeline.
 
-**Release status:** The verified local implementation is described here. Source publication and a redistribution-authorized demo dataset are being prepared; a live demo link will be added after deployment.
+**Release status:** Source code and the design file are published here. The match archive and club crest assets whose redistribution permissions are unconfirmed are intentionally excluded. The Vercel demo requires an authorized archive and visual assets; no public demo is claimed.
 
 ### Features
 
@@ -131,7 +131,7 @@ The reviewed local dataset on December 28, 2026 contains 3,970 matches across 35
 
 ### Run and deploy
 
-Once the source and an authorized archive are present, run `npm ci` and `npm run build:demo` from `frontend/`. The Vercel static deployment uses root directory `frontend`, build command `npm run build:demo`, and output directory `vercel-demo`. No environment variables or hosted backend are required for that demo. Refresh and data collection are deliberately disabled. The local Python workflow and commands are documented above.
+Once an authorized archive and approved visual assets are available, run `npm ci` and `npm run build:demo` from `frontend/`. The Vercel static deployment uses root directory `frontend`, build command `npm run build:demo`, and output directory `vercel-demo`. No environment variables or hosted backend are required for that demo. Refresh and data collection are deliberately disabled. The local Python workflow and commands are documented above.
 
 ### Verification and limitations
 

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تحلیل لیگ برتر انگلیس | Thirdline</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f4;color:#163438;font:15px/1.9 Tahoma,Arial,sans-serif}
+main,header>div{max-width:1180px;margin:auto;padding:0 24px}header{background:#082f35;color:white;border-bottom:5px solid #21d399;padding:30px 0 42px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(23px,3vw,34px);line-height:1.55}h2{font-size:19px}p,small{color:#516970}header p{color:#b4d7d4;margin:8px 0}
+.brand{font:800 16px Arial;letter-spacing:3px;color:#75efbf}.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.chip{display:inline-block;background:#15494c;padding:3px 13px;border-radius:20px;color:#9beaca;font-size:12px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-26px}
+article,section{border:1px solid #dfe7e5;background:white;border-radius:15px;padding:20px;box-shadow:0 4px 14px #062d3210;min-width:0}
+article b{display:block;color:#07695e;font:700 29px/1.6 Tahoma}article span{color:#526a70;font-size:13px}
+section{margin-top:20px}a{color:#067769;text-underline-offset:4px}select,button{font:inherit;border:1px solid #b5c9c7;background:white;color:#163438;border-radius:9px;padding:6px 12px;cursor:pointer;max-width:100%}select{direction:ltr}
+button:hover,select:focus-visible,button:focus-visible{background:#edfcf7;outline:2px solid #0da875}
+.grid{display:grid;grid-template-columns:1.4fr 1fr;gap:20px}.scroll{overflow:auto;max-height:510px;margin-top:12px}
+table{width:100%;border-collapse:separate;border-spacing:0;text-align:center;white-space:nowrap;font-size:13px}
+td,th{padding:9px 10px;border-bottom:1px solid #edf1f0;font-variant-numeric:tabular-nums}th{position:sticky;top:0;color:#516970;font-weight:400;background:#f2f7f6}
+tbody tr:hover{background:#f1fcf8}#rank td:nth-child(2){text-align:left;font-family:Arial;font-size:14px;direction:ltr}#rank td:last-child{font-weight:bold;color:#086456}
+#trend{margin-top:10px;display:grid;gap:4px}.bar{display:grid;grid-template-columns:65px 1fr 40px;gap:8px;align-items:center;border:0;background:none;padding:4px 6px;font-size:13px;direction:ltr;text-align:left}.bar i{height:13px;background:#d6e8e4;border-radius:3px;display:block}.bar.active{background:#edf9f6}.bar.active i{background:#00ac80}.bar b{font-weight:500}
+#summary{padding:12px 0;border-bottom:1px solid #ddd}#summary strong{color:#066954;margin-left:12px}
+label{color:#536b70}footer{padding:20px 0 44px}footer p{font-size:13px}#pages{margin-top:12px}button:disabled{opacity:.5;cursor:default}
+@media(max-width:850px){.grid{grid-template-columns:1fr;gap:0}.cards{grid-template-columns:1fr 1fr;gap:9px}article,section{padding:14px}main,header>div{padding:0 12px}select{font-size:13px}article b{font-size:23px}.flex{gap:7px}body{font-size:14px}}
+@media(max-width:600px){
+#rank th:nth-child(4),#rank th:nth-child(5),#rank th:nth-child(6),#rank td:nth-child(4),#rank td:nth-child(5),#rank td:nth-child(6){display:none}
+td,th{padding:9px 5px}#rank td:nth-child(2){font-size:12px;white-space:normal;max-width:130px}
+#games th:last-child,#games td:last-child{display:none}#games td{white-space:normal;font-size:12px}
+#games td:nth-child(3),#games td:first-child{white-space:nowrap} .flex{min-width:0} .brand{font-size:13px}
+}
+</style>
+<header><div>
+<div class="flex"><h1>تحلیل لیگ برتر انگلیس</h1><span class="brand" dir="ltr">THIRDLINE / PL</span></div>
+<p id="range"></p><span id="last" class="chip"></span>
+</div></header>
+<main>
+<div id="cards" class="cards"></div>
+<div class="grid">
+<section>
+<div class="flex"><h2>جدول فصل</h2><select aria-label="انتخاب فصل" id="season"></select></div>
+<p id="caption"></p>
+<div class="scroll"><table id="rank"><thead><tr><th>رتبه</th><th>تیم</th><th>بازی</th><th>برد</th><th>مساوی</th><th>باخت</th><th>تفاضل</th><th>امتیاز</th></tr></thead><tbody></tbody></table></div>
+<small>امتیاز جدول شامل کسر امتیازهای ثبت‌شده است. <a href="standings.csv">جدول همه فصل‌ها</a></small>
+</section>
+<section>
+<h2>میانگین گل در هر بازی</h2><p>برای دیدن جدول هر فصل روی نوار آن بزنید.</p>
+<div id="trend"></div><small>مقیاس از صفر تا چهار گل است. آمار فصل جاری موقت است.</small>
+</section></div>
+<section>
+<div class="flex"><h2>نتایج در بازهٔ تقویمی</h2>
+<div class="flex"><select id="team" aria-label="تیم"></select><select id="opponent" aria-label="حریف"></select>
+<select id="venue" aria-label="محل بازی"><option value="">همه بازی‌ها</option><option value="1">میزبان</option><option value="2">مهمان</option></select></div></div>
+<div id="summary"></div>
+<div class="scroll"><table id="games"><thead><tr><th>تاریخ</th><th>میزبان</th><th>نتیجه</th><th>مهمان</th><th>فصل</th></tr></thead><tbody></tbody></table></div>
+<div id="pages" class="flex"><button id="prev">قبلی</button><span id="page"></span><button id="next">بعدی</button></div>
+</section>
+<section><h2>ارزیابی مدل نتیجهٔ بازی</h2><p id="model"></p><small>مدل برای هر بازی از امتیاز قدرت الو و فرم پیش از آن بازی استفاده می‌کند. دقت روی بازی‌های گذشته تضمینی برای بازی‌های آینده نیست.</small></section>
+<footer><div class="flex"><a href="matches.csv">مسابقات بازهٔ تقویمی</a><a href="matches_complete_seasons.csv">فصل‌های کامل</a><a href="features.csv">ویژگی‌های پیش از بازی</a><a href="clusters.csv">خوشه‌های تیم‌ها</a><a href="quality_issues.csv">کیفیت داده‌ها</a></div>
+<p id="quality"></p><p>منابع داده‌ <a href="https://www.football-data.co.uk/englandm.php">Football-Data</a> و <a href="https://fantasy.premierleague.com/api/fixtures/">Premier League</a></p></footer>
+</main>
+<script type="application/json" id="payload">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id), d=JSON.parse($('payload').textContent),s=d.state;
+const num=(n,k=0)=>Number(n).toLocaleString('fa-IR',{maximumFractionDigits:k});
+const label=(el,v,tag='span')=>{let e=document.createElement(tag);e.textContent=v;el.append(e);return e};
+const row=(el,vals)=>{let r=el.insertRow();vals.forEach(v=>{let c=r.insertCell();c.textContent=v;c.dir='ltr'})};
+$('range').textContent='بازهٔ تقویمی از '+s.start+' تا '+s.as_of+'  |  '+num(s.complete_seasons.length)+' فصل کامل به‌صورت جداگانه';
+$('last').textContent='آخرین بازی ثبت‌شده  '+s.last_match;
+let goals=d.games.reduce((a,g)=>a+g[3]+g[4],0);
+for(let [name,v] of [['مسابقه',num(d.games.length)],['باشگاه',num(s.teams)],['گل',num(goals)],['میانگین گل',num(goals/d.games.length,2)]]){
+ const card=label($('cards'),'','article');label(card,name);label(card,v,'b')}
+const seasons=d.season_summary.slice().reverse();
+for(let a of seasons){
+ $('season').add(new Option(a.season,a.season));
+ let b=label($('trend'),'','button');b.className='bar';b.dataset.season=a.season;
+ label(b,a.season);label(b,'','i').style.width=Math.min(100,a.goals_per_match*25)+'%';label(b,num(a.goals_per_match,2),'b');
+ b.onclick=()=>{$('season').value=a.season;rank()}}
+function rank(){
+ const code=$('season').value,a=seasons.find(x=>x.season===code), body=$('rank').tBodies[0];body.replaceChildren();
+ $('caption').textContent=(a.completed?'فصل کامل':'فصل در جریان')+' · '+num(a.matches)+' مسابقه · '+num(a.goals)+' گل';
+ for(let t of d.standings.filter(t=>t.season===code))row(body,[num(t.rank),t.team,...[t.MP,t.W,t.D,t.L,t.GD,t.PTS].map(n=>num(n))]);
+ document.querySelectorAll('.bar').forEach(b=>b.classList.toggle('active',b.dataset.season===code))}
+$('season').onchange=rank;rank();
+const teams=d.clubs.map(t=>t.team).sort();
+$('team').add(new Option('همه تیم‌ها',''));$('opponent').add(new Option('همه حریفان',''));
+for(let t of teams){$('team').add(new Option(t,t));$('opponent').add(new Option(t,t))}
+let page=0, size=10;
+function show(){
+ const a=$('team').value,b=$('opponent').value,v=Number($('venue').value);
+ $('opponent').disabled=$('venue').disabled=!a;
+ const list=d.games.filter(g=>!a||([1,2].some(i=>g[i]===a&&(!b||g[3-i]===b)&&(!v||v===i)))).reverse();
+ let wins=0,draws=0;for(let g of list){if(g[3]===g[4])draws++;else if((g[3]>g[4])===(!a||g[1]===a))wins++}
+ const summary=$('summary');summary.replaceChildren();
+ for(let [k,n] of [['بازی',list.length],[a?'برد':'برد میزبان',wins],['مساوی',draws],[a?'باخت':'برد مهمان',list.length-wins-draws]])label(summary,num(n)+' '+k,'strong');
+ const body=$('games').tBodies[0];body.replaceChildren();
+ list.slice(page*size,(page+1)*size).forEach(g=>row(body,[g[0],g[1],num(g[3])+' – '+num(g[4]),g[2],g[5]]));
+ $('prev').disabled=page===0;$('next').disabled=(page+1)*size>=list.length;$('page').textContent=list.length?'صفحهٔ '+num(page+1)+' از '+num(Math.ceil(list.length/size)):'بازی‌ای پیدا نشد'}
+for(let id of ['team','opponent','venue'])$(id).onchange=()=>{page=0;show()};
+$('next').onclick=()=>{page++;show()};$('prev').onclick=()=>{page--;show()};show();
+const [m,base]=d.model_metrics;
+$('model').textContent='فصل آزمون '+m.test_season+'، '+num(m.test_matches)+' بازی. دقت مدل '+num(m.accuracy*100,1)+'٪ و دقت روش پایه '+num(base.accuracy*100,1)+'٪ بود.';
+$('quality').textContent=num(s.missing_detail)+' بازی بدون آمار تکمیلی و '+num(s.rows.quality_issues)+' مورد ناسازگاری در آمار ثبت شده است. خانه‌های خالی به معنی دادهٔ ناموجود است.'+(s.warnings.length?' هشدار دریافت داده در manifest.json ثبت شده است.':'');
+</script>
+</html>
