@@ -2,7 +2,7 @@
 
 **سامانه تحلیل داده فوتبال، مقایسه باشگاه‌ها و داده‌کاوی لیگ برتر انگلیس**
 
-[English](#english) · [نسخه اولیه پروژه](https://github.com/MohammadBorji83/football-team-search)
+[مشاهده دمو آنلاین](https://frontend-red-eta-73.vercel.app) · [English](#english) · [نسخه اولیه پروژه](https://github.com/MohammadBorji83/football-team-search)
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)
 
@@ -10,7 +10,7 @@
 
 Thirdline یک پروژه نمونه‌کار فول‌استک برای تبدیل داده مسابقات فوتبال به بینش قابل بررسی است. این پروژه بازطراحی و توسعه‌ی Football Team Search است؛ از یک ابزار ساده جست‌وجوی تیم‌ها به داشبورد تحلیل آماری، مقایسه تیم‌ها، داده‌کاوی و خط پردازش خودکار داده در Python تبدیل شده است.
 
-> وضعیت انتشار: سورس، فایل طراحی، آرشیو مسابقات و نشان‌های باشگاهی با تأیید صاحب پروژه در این ریپازیتوری قرار دارند. دموی Vercel به‌صورت آرشیوی و بدون بک‌اند قابل ساخت است؛ لینک آنلاین پس از استقرار اضافه می‌شود.
+> وضعیت انتشار: سورس، فایل طراحی، آرشیو مسابقات و نشان‌های باشگاهی با تأیید صاحب پروژه در این ریپازیتوری قرار دارند. دموی Vercel به‌صورت آرشیوی و بدون بک‌اند منتشر شده است: [مشاهده دمو](https://frontend-red-eta-73.vercel.app).
 
 ## امکانات
 
@@ -113,7 +113,7 @@ python -m backend.dashboard
 
 Thirdline is a bilingual football analytics portfolio project. It reimagines the original [Football Team Search](https://github.com/MohammadBorji83/football-team-search) as a data-driven dashboard with club comparison, standings, head-to-head analysis, data mining and an automated Python data pipeline.
 
-**Release status:** Source code, design file, match archive and club crest assets are included with the project owner’s confirmation of redistribution permission. The archive demo can be built for Vercel; no live deployment is claimed.
+**Release status:** Source code, design file, match archive and club crest assets are included with the project owner’s confirmation of redistribution permission. The static archive demo is deployed on Vercel: [Open live demo](https://frontend-red-eta-73.vercel.app). It does not retrieve live fixtures.
 
 ### Features
 
