@@ -1,0 +1,4922 @@
+[
+  {
+    "date": "2026-08-21",
+    "team1": "Arsenal",
+    "team2": "Coventry City",
+    "score": {
+      "ft": [
+        3,
+        0
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 20,
+      "home_on_target": 6,
+      "home_corners": 8,
+      "home_fouls": 10,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 4,
+      "away_on_target": 1,
+      "away_corners": 2,
+      "away_fouls": 13,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-22",
+    "team1": "Brentford",
+    "team2": "Tottenham Hotspur",
+    "score": {
+      "ft": [
+        3,
+        0
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 26,
+      "home_on_target": 8,
+      "home_corners": 7,
+      "home_fouls": 17,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 9,
+      "away_on_target": 4,
+      "away_corners": 3,
+      "away_fouls": 14,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-22",
+    "team1": "Everton",
+    "team2": "Crystal Palace",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 16,
+      "home_on_target": 5,
+      "home_corners": 4,
+      "home_fouls": 5,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 11,
+      "away_on_target": 4,
+      "away_corners": 0,
+      "away_fouls": 15,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-22",
+    "team1": "Hull City",
+    "team2": "Manchester United",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 8,
+      "home_on_target": 4,
+      "home_corners": 1,
+      "home_fouls": 10,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 21,
+      "away_on_target": 5,
+      "away_corners": 6,
+      "away_fouls": 9,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-22",
+    "team1": "Ipswich Town",
+    "team2": "Sunderland",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 10,
+      "home_on_target": 3,
+      "home_corners": 3,
+      "home_fouls": 12,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 11,
+      "away_on_target": 4,
+      "away_corners": 5,
+      "away_fouls": 14,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-22",
+    "team1": "Nottingham Forest",
+    "team2": "Leeds United",
+    "score": {
+      "ft": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 2,
+      "home_corners": 3,
+      "home_fouls": 15,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 11,
+      "away_on_target": 3,
+      "away_corners": 2,
+      "away_fouls": 14,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-23",
+    "team1": "Brighton & Hove Albion",
+    "team2": "Aston Villa",
+    "score": {
+      "ft": [
+        4,
+        0
+      ],
+      "ht": [
+        4,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 21,
+      "home_on_target": 6,
+      "home_corners": 5,
+      "home_fouls": 12,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 6,
+      "away_on_target": 0,
+      "away_corners": 2,
+      "away_fouls": 11,
+      "away_yellow": 3,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-23",
+    "team1": "Manchester City",
+    "team2": "AFC Bournemouth",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 6,
+      "home_corners": 8,
+      "home_fouls": 11,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 5,
+      "away_on_target": 4,
+      "away_corners": 3,
+      "away_fouls": 11,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-23",
+    "team1": "Newcastle United",
+    "team2": "Liverpool",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 4,
+      "home_corners": 2,
+      "home_fouls": 16,
+      "home_yellow": 5,
+      "home_red": 0,
+      "away_shots": 27,
+      "away_on_target": 7,
+      "away_corners": 6,
+      "away_fouls": 15,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-24",
+    "team1": "Fulham",
+    "team2": "Chelsea",
+    "score": {
+      "ft": [
+        2,
+        3
+      ],
+      "ht": [
+        1,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 14,
+      "home_on_target": 6,
+      "home_corners": 6,
+      "home_fouls": 12,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 18,
+      "away_on_target": 6,
+      "away_corners": 4,
+      "away_fouls": 7,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-28",
+    "team1": "Crystal Palace",
+    "team2": "Manchester City",
+    "score": {
+      "ft": [
+        1,
+        4
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 9,
+      "home_on_target": 1,
+      "home_corners": 2,
+      "home_fouls": 8,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 18,
+      "away_on_target": 9,
+      "away_corners": 6,
+      "away_fouls": 11,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-29",
+    "team1": "AFC Bournemouth",
+    "team2": "Everton",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 17,
+      "home_on_target": 5,
+      "home_corners": 10,
+      "home_fouls": 11,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 13,
+      "away_on_target": 7,
+      "away_corners": 7,
+      "away_fouls": 14,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-29",
+    "team1": "Coventry City",
+    "team2": "Hull City",
+    "score": {
+      "ft": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 11,
+      "home_on_target": 3,
+      "home_corners": 6,
+      "home_fouls": 11,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 6,
+      "away_on_target": 2,
+      "away_corners": 2,
+      "away_fouls": 8,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-29",
+    "team1": "Liverpool",
+    "team2": "Nottingham Forest",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 4,
+      "home_corners": 3,
+      "home_fouls": 13,
+      "home_yellow": 4,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 3,
+      "away_corners": 5,
+      "away_fouls": 10,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-29",
+    "team1": "Tottenham Hotspur",
+    "team2": "Newcastle United",
+    "score": {
+      "ft": [
+        0,
+        2
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 17,
+      "home_on_target": 6,
+      "home_corners": 9,
+      "home_fouls": 15,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 11,
+      "away_on_target": 2,
+      "away_corners": 7,
+      "away_fouls": 9,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-30",
+    "team1": "Chelsea",
+    "team2": "Brighton & Hove Albion",
+    "score": {
+      "ft": [
+        4,
+        3
+      ],
+      "ht": [
+        3,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 17,
+      "home_on_target": 6,
+      "home_corners": 4,
+      "home_fouls": 6,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 15,
+      "away_on_target": 6,
+      "away_corners": 7,
+      "away_fouls": 12,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-30",
+    "team1": "Leeds United",
+    "team2": "Brentford",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 2,
+      "home_corners": 5,
+      "home_fouls": 5,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 22,
+      "away_on_target": 5,
+      "away_corners": 6,
+      "away_fouls": 13,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-30",
+    "team1": "Manchester United",
+    "team2": "Ipswich Town",
+    "score": {
+      "ft": [
+        5,
+        2
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 33,
+      "home_on_target": 11,
+      "home_corners": 8,
+      "home_fouls": 7,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 9,
+      "away_on_target": 5,
+      "away_corners": 4,
+      "away_fouls": 12,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-30",
+    "team1": "Sunderland",
+    "team2": "Fulham",
+    "score": {
+      "ft": [
+        1,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 4,
+      "home_corners": 3,
+      "home_fouls": 10,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 11,
+      "away_on_target": 0,
+      "away_corners": 4,
+      "away_fouls": 15,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-08-31",
+    "team1": "Aston Villa",
+    "team2": "Arsenal",
+    "score": {
+      "ft": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 7,
+      "home_on_target": 0,
+      "home_corners": 2,
+      "home_fouls": 17,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 7,
+      "away_on_target": 2,
+      "away_corners": 4,
+      "away_fouls": 6,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-04",
+    "team1": "Ipswich Town",
+    "team2": "Liverpool",
+    "score": {
+      "ft": [
+        0,
+        2
+      ],
+      "ht": [
+        0,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 14,
+      "home_on_target": 5,
+      "home_corners": 4,
+      "home_fouls": 6,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 10,
+      "away_on_target": 7,
+      "away_corners": 3,
+      "away_fouls": 13,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-05",
+    "team1": "Brentford",
+    "team2": "Sunderland",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 2,
+      "home_corners": 4,
+      "home_fouls": 19,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 14,
+      "away_on_target": 5,
+      "away_corners": 3,
+      "away_fouls": 9,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-05",
+    "team1": "Brighton & Hove Albion",
+    "team2": "Leeds United",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 20,
+      "home_on_target": 5,
+      "home_corners": 7,
+      "home_fouls": 13,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 10,
+      "away_on_target": 5,
+      "away_corners": 6,
+      "away_fouls": 16,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-05",
+    "team1": "Fulham",
+    "team2": "Crystal Palace",
+    "score": {
+      "ft": [
+        2,
+        3
+      ],
+      "ht": [
+        2,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 25,
+      "home_on_target": 6,
+      "home_corners": 7,
+      "home_fouls": 6,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 10,
+      "away_on_target": 5,
+      "away_corners": 1,
+      "away_fouls": 7,
+      "away_yellow": 0,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-05",
+    "team1": "Hull City",
+    "team2": "Aston Villa",
+    "score": {
+      "ft": [
+        0,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 11,
+      "home_on_target": 4,
+      "home_corners": 3,
+      "home_fouls": 10,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 13,
+      "away_on_target": 1,
+      "away_corners": 4,
+      "away_fouls": 5,
+      "away_yellow": 0,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-05",
+    "team1": "Manchester City",
+    "team2": "Coventry City",
+    "score": {
+      "ft": [
+        1,
+        0
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 15,
+      "home_on_target": 4,
+      "home_corners": 4,
+      "home_fouls": 7,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 3,
+      "away_corners": 5,
+      "away_fouls": 17,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-05",
+    "team1": "Newcastle United",
+    "team2": "AFC Bournemouth",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        1,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 8,
+      "home_on_target": 2,
+      "home_corners": 4,
+      "home_fouls": 19,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 17,
+      "away_on_target": 5,
+      "away_corners": 3,
+      "away_fouls": 17,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-05",
+    "team1": "Nottingham Forest",
+    "team2": "Tottenham Hotspur",
+    "score": {
+      "ft": [
+        0,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 2,
+      "home_corners": 2,
+      "home_fouls": 22,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 11,
+      "away_on_target": 0,
+      "away_corners": 10,
+      "away_fouls": 14,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-06",
+    "team1": "Arsenal",
+    "team2": "Chelsea",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 16,
+      "home_on_target": 9,
+      "home_corners": 5,
+      "home_fouls": 13,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 13,
+      "away_on_target": 5,
+      "away_corners": 3,
+      "away_fouls": 16,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-06",
+    "team1": "Everton",
+    "team2": "Manchester United",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 18,
+      "home_on_target": 6,
+      "home_corners": 4,
+      "home_fouls": 7,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 14,
+      "away_on_target": 3,
+      "away_corners": 3,
+      "away_fouls": 11,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-12",
+    "team1": "AFC Bournemouth",
+    "team2": "Brentford",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 20,
+      "home_on_target": 10,
+      "home_corners": 2,
+      "home_fouls": 10,
+      "home_yellow": 5,
+      "home_red": 0,
+      "away_shots": 8,
+      "away_on_target": 2,
+      "away_corners": 1,
+      "away_fouls": 13,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-12",
+    "team1": "Aston Villa",
+    "team2": "Nottingham Forest",
+    "score": {
+      "ft": [
+        1,
+        2
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 7,
+      "home_on_target": 5,
+      "home_corners": 6,
+      "home_fouls": 11,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 22,
+      "away_on_target": 7,
+      "away_corners": 1,
+      "away_fouls": 16,
+      "away_yellow": 5,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-12",
+    "team1": "Chelsea",
+    "team2": "Hull City",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        1,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 7,
+      "home_corners": 10,
+      "home_fouls": 7,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 14,
+      "away_on_target": 5,
+      "away_corners": 4,
+      "away_fouls": 12,
+      "away_yellow": 5,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-12",
+    "team1": "Crystal Palace",
+    "team2": "Ipswich Town",
+    "score": {
+      "ft": [
+        2,
+        3
+      ],
+      "ht": [
+        1,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 11,
+      "home_on_target": 4,
+      "home_corners": 6,
+      "home_fouls": 6,
+      "home_yellow": 1,
+      "home_red": 1,
+      "away_shots": 12,
+      "away_on_target": 6,
+      "away_corners": 3,
+      "away_fouls": 16,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-12",
+    "team1": "Liverpool",
+    "team2": "Fulham",
+    "score": {
+      "ft": [
+        0,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 14,
+      "home_on_target": 3,
+      "home_corners": 5,
+      "home_fouls": 11,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 10,
+      "away_on_target": 4,
+      "away_corners": 8,
+      "away_fouls": 8,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-12",
+    "team1": "Sunderland",
+    "team2": "Arsenal",
+    "score": {
+      "ft": [
+        0,
+        2
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 3,
+      "home_corners": 4,
+      "home_fouls": 18,
+      "home_yellow": 6,
+      "home_red": 1,
+      "away_shots": 11,
+      "away_on_target": 5,
+      "away_corners": 2,
+      "away_fouls": 11,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-12",
+    "team1": "Tottenham Hotspur",
+    "team2": "Everton",
+    "score": {
+      "ft": [
+        0,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 14,
+      "home_on_target": 2,
+      "home_corners": 5,
+      "home_fouls": 14,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 3,
+      "away_corners": 6,
+      "away_fouls": 8,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-13",
+    "team1": "Coventry City",
+    "team2": "Brighton & Hove Albion",
+    "score": {
+      "ft": [
+        0,
+        5
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 14,
+      "home_on_target": 6,
+      "home_corners": 5,
+      "home_fouls": 9,
+      "home_yellow": 0,
+      "home_red": 1,
+      "away_shots": 22,
+      "away_on_target": 7,
+      "away_corners": 3,
+      "away_fouls": 15,
+      "away_yellow": 0,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-13",
+    "team1": "Manchester United",
+    "team2": "Manchester City",
+    "score": {
+      "ft": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 16,
+      "home_on_target": 3,
+      "home_corners": 6,
+      "home_fouls": 17,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 6,
+      "away_on_target": 2,
+      "away_corners": 7,
+      "away_fouls": 10,
+      "away_yellow": 2,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-14",
+    "team1": "Leeds United",
+    "team2": "Newcastle United",
+    "score": {
+      "ft": [
+        4,
+        1
+      ],
+      "ht": [
+        3,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 15,
+      "home_on_target": 6,
+      "home_corners": 5,
+      "home_fouls": 8,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 7,
+      "away_on_target": 5,
+      "away_corners": 5,
+      "away_fouls": 13,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-18",
+    "team1": "Brentford",
+    "team2": "Chelsea",
+    "score": {
+      "ft": [
+        3,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 6,
+      "home_corners": 4,
+      "home_fouls": 10,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 2,
+      "away_corners": 12,
+      "away_fouls": 7,
+      "away_yellow": 0,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-19",
+    "team1": "Brighton & Hove Albion",
+    "team2": "Arsenal",
+    "score": {
+      "ft": [
+        3,
+        0
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 17,
+      "home_on_target": 5,
+      "home_corners": 5,
+      "home_fouls": 13,
+      "home_yellow": 4,
+      "home_red": 0,
+      "away_shots": 11,
+      "away_on_target": 2,
+      "away_corners": 6,
+      "away_fouls": 11,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-19",
+    "team1": "Everton",
+    "team2": "Ipswich Town",
+    "score": {
+      "ft": [
+        1,
+        0
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 21,
+      "home_on_target": 2,
+      "home_corners": 4,
+      "home_fouls": 6,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 13,
+      "away_on_target": 4,
+      "away_corners": 4,
+      "away_fouls": 12,
+      "away_yellow": 1,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-19",
+    "team1": "Newcastle United",
+    "team2": "Hull City",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 5,
+      "home_corners": 4,
+      "home_fouls": 4,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 22,
+      "away_on_target": 4,
+      "away_corners": 7,
+      "away_fouls": 10,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-19",
+    "team1": "Nottingham Forest",
+    "team2": "Coventry City",
+    "score": {
+      "ft": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 24,
+      "home_on_target": 3,
+      "home_corners": 6,
+      "home_fouls": 12,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 10,
+      "away_on_target": 3,
+      "away_corners": 2,
+      "away_fouls": 10,
+      "away_yellow": 0,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-19",
+    "team1": "Tottenham Hotspur",
+    "team2": "Aston Villa",
+    "score": {
+      "ft": [
+        2,
+        3
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 20,
+      "home_on_target": 7,
+      "home_corners": 11,
+      "home_fouls": 9,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 15,
+      "away_on_target": 6,
+      "away_corners": 1,
+      "away_fouls": 13,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-20",
+    "team1": "AFC Bournemouth",
+    "team2": "Liverpool",
+    "score": {
+      "ft": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 9,
+      "home_on_target": 2,
+      "home_corners": 3,
+      "home_fouls": 11,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 3,
+      "away_corners": 3,
+      "away_fouls": 13,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-20",
+    "team1": "Fulham",
+    "team2": "Manchester United",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 6,
+      "home_corners": 3,
+      "home_fouls": 9,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 29,
+      "away_on_target": 6,
+      "away_corners": 13,
+      "away_fouls": 5,
+      "away_yellow": 0,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-20",
+    "team1": "Leeds United",
+    "team2": "Crystal Palace",
+    "score": {
+      "ft": [
+        0,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 2,
+      "home_corners": 4,
+      "home_fouls": 10,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 4,
+      "away_corners": 3,
+      "away_fouls": 12,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-09-20",
+    "team1": "Manchester City",
+    "team2": "Sunderland",
+    "score": {
+      "ft": [
+        5,
+        3
+      ],
+      "ht": [
+        3,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 16,
+      "home_on_target": 6,
+      "home_corners": 6,
+      "home_fouls": 14,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 17,
+      "away_on_target": 9,
+      "away_corners": 5,
+      "away_fouls": 14,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-10",
+    "team1": "Arsenal",
+    "team2": "Leeds United",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 6,
+      "home_corners": 2,
+      "home_fouls": 12,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 11,
+      "away_on_target": 5,
+      "away_corners": 4,
+      "away_fouls": 20,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-10",
+    "team1": "Aston Villa",
+    "team2": "Brentford",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 20,
+      "home_on_target": 7,
+      "home_corners": 2,
+      "home_fouls": 7,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 14,
+      "away_on_target": 4,
+      "away_corners": 2,
+      "away_fouls": 24,
+      "away_yellow": 5,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-10",
+    "team1": "Chelsea",
+    "team2": "AFC Bournemouth",
+    "score": {
+      "ft": [
+        5,
+        1
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 10,
+      "home_on_target": 6,
+      "home_corners": 1,
+      "home_fouls": 7,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 9,
+      "away_on_target": 4,
+      "away_corners": 7,
+      "away_fouls": 15,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-10",
+    "team1": "Ipswich Town",
+    "team2": "Fulham",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 11,
+      "home_on_target": 5,
+      "home_corners": 2,
+      "home_fouls": 8,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 13,
+      "away_on_target": 5,
+      "away_corners": 5,
+      "away_fouls": 10,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-10",
+    "team1": "Manchester United",
+    "team2": "Tottenham Hotspur",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 4,
+      "home_corners": 4,
+      "home_fouls": 13,
+      "home_yellow": 4,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 3,
+      "away_corners": 4,
+      "away_fouls": 16,
+      "away_yellow": 3,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-10",
+    "team1": "Sunderland",
+    "team2": "Brighton & Hove Albion",
+    "score": {
+      "ft": [
+        0,
+        2
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 3,
+      "home_corners": 7,
+      "home_fouls": 8,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 13,
+      "away_on_target": 4,
+      "away_corners": 5,
+      "away_fouls": 12,
+      "away_yellow": 1,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-11",
+    "team1": "Crystal Palace",
+    "team2": "Nottingham Forest",
+    "score": {
+      "ft": [
+        3,
+        1
+      ],
+      "ht": [
+        2,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 7,
+      "home_corners": 5,
+      "home_fouls": 11,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 24,
+      "away_on_target": 6,
+      "away_corners": 8,
+      "away_fouls": 10,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-11",
+    "team1": "Hull City",
+    "team2": "Everton",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 9,
+      "home_on_target": 5,
+      "home_corners": 7,
+      "home_fouls": 15,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 15,
+      "away_on_target": 7,
+      "away_corners": 6,
+      "away_fouls": 4,
+      "away_yellow": 0,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-11",
+    "team1": "Liverpool",
+    "team2": "Manchester City",
+    "score": {
+      "ft": [
+        0,
+        3
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 6,
+      "home_corners": 5,
+      "home_fouls": 19,
+      "home_yellow": 4,
+      "home_red": 1,
+      "away_shots": 15,
+      "away_on_target": 4,
+      "away_corners": 6,
+      "away_fouls": 14,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-12",
+    "team1": "Coventry City",
+    "team2": "Newcastle United",
+    "score": {
+      "ft": [
+        4,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 9,
+      "home_on_target": 6,
+      "home_corners": 2,
+      "home_fouls": 3,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 19,
+      "away_on_target": 6,
+      "away_corners": 6,
+      "away_fouls": 10,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-17",
+    "team1": "Brentford",
+    "team2": "Liverpool",
+    "score": {
+      "ft": [
+        1,
+        2
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 10,
+      "home_on_target": 2,
+      "home_corners": 3,
+      "home_fouls": 7,
+      "home_yellow": 4,
+      "home_red": 2,
+      "away_shots": 21,
+      "away_on_target": 5,
+      "away_corners": 9,
+      "away_fouls": 13,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-17",
+    "team1": "Everton",
+    "team2": "Chelsea",
+    "score": {
+      "ft": [
+        0,
+        2
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 6,
+      "home_on_target": 5,
+      "home_corners": 5,
+      "home_fouls": 8,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 18,
+      "away_on_target": 7,
+      "away_corners": 7,
+      "away_fouls": 15,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-17",
+    "team1": "Fulham",
+    "team2": "Hull City",
+    "score": {
+      "ft": [
+        1,
+        0
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 18,
+      "home_on_target": 6,
+      "home_corners": 10,
+      "home_fouls": 13,
+      "home_yellow": 2,
+      "home_red": 1,
+      "away_shots": 5,
+      "away_on_target": 0,
+      "away_corners": 2,
+      "away_fouls": 11,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-17",
+    "team1": "Manchester City",
+    "team2": "Ipswich Town",
+    "score": {
+      "ft": [
+        3,
+        2
+      ],
+      "ht": [
+        2,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 19,
+      "home_on_target": 6,
+      "home_corners": 2,
+      "home_fouls": 8,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 8,
+      "away_on_target": 3,
+      "away_corners": 3,
+      "away_fouls": 16,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-17",
+    "team1": "Newcastle United",
+    "team2": "Aston Villa",
+    "score": {
+      "ft": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 16,
+      "home_on_target": 1,
+      "home_corners": 4,
+      "home_fouls": 14,
+      "home_yellow": 6,
+      "home_red": 0,
+      "away_shots": 15,
+      "away_on_target": 3,
+      "away_corners": 5,
+      "away_fouls": 11,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-18",
+    "team1": "AFC Bournemouth",
+    "team2": "Sunderland",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 29,
+      "home_on_target": 6,
+      "home_corners": 5,
+      "home_fouls": 16,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 3,
+      "away_on_target": 0,
+      "away_corners": 3,
+      "away_fouls": 7,
+      "away_yellow": 2,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-18",
+    "team1": "Brighton & Hove Albion",
+    "team2": "Crystal Palace",
+    "score": {
+      "ft": [
+        5,
+        0
+      ],
+      "ht": [
+        3,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 17,
+      "home_on_target": 9,
+      "home_corners": 8,
+      "home_fouls": 13,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 5,
+      "away_on_target": 1,
+      "away_corners": 5,
+      "away_fouls": 11,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-18",
+    "team1": "Leeds United",
+    "team2": "Manchester United",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 5,
+      "home_corners": 2,
+      "home_fouls": 16,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 13,
+      "away_on_target": 3,
+      "away_corners": 3,
+      "away_fouls": 5,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-18",
+    "team1": "Nottingham Forest",
+    "team2": "Arsenal",
+    "score": {
+      "ft": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 14,
+      "home_on_target": 2,
+      "home_corners": 8,
+      "home_fouls": 14,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 9,
+      "away_on_target": 1,
+      "away_corners": 6,
+      "away_fouls": 8,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-19",
+    "team1": "Tottenham Hotspur",
+    "team2": "Coventry City",
+    "score": {
+      "ft": [
+        3,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 16,
+      "home_on_target": 5,
+      "home_corners": 4,
+      "home_fouls": 15,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 1,
+      "away_corners": 4,
+      "away_fouls": 14,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-23",
+    "team1": "Ipswich Town",
+    "team2": "Nottingham Forest",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 7,
+      "home_on_target": 3,
+      "home_corners": 0,
+      "home_fouls": 9,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 17,
+      "away_on_target": 5,
+      "away_corners": 5,
+      "away_fouls": 11,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-24",
+    "team1": "Arsenal",
+    "team2": "Everton",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 20,
+      "home_on_target": 4,
+      "home_corners": 12,
+      "home_fouls": 11,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 8,
+      "away_on_target": 3,
+      "away_corners": 3,
+      "away_fouls": 13,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-24",
+    "team1": "Aston Villa",
+    "team2": "Manchester City",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 8,
+      "home_on_target": 2,
+      "home_corners": 4,
+      "home_fouls": 21,
+      "home_yellow": 4,
+      "home_red": 0,
+      "away_shots": 15,
+      "away_on_target": 7,
+      "away_corners": 7,
+      "away_fouls": 17,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-24",
+    "team1": "Chelsea",
+    "team2": "Tottenham Hotspur",
+    "score": {
+      "ft": [
+        0,
+        2
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 7,
+      "home_on_target": 4,
+      "home_corners": 4,
+      "home_fouls": 14,
+      "home_yellow": 4,
+      "home_red": 1,
+      "away_shots": 15,
+      "away_on_target": 4,
+      "away_corners": 6,
+      "away_fouls": 14,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-24",
+    "team1": "Coventry City",
+    "team2": "Fulham",
+    "score": {
+      "ft": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 2,
+      "home_corners": 4,
+      "home_fouls": 9,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 3,
+      "away_corners": 6,
+      "away_fouls": 11,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-25",
+    "team1": "Crystal Palace",
+    "team2": "Newcastle United",
+    "score": {
+      "ft": [
+        0,
+        2
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 17,
+      "home_on_target": 4,
+      "home_corners": 7,
+      "home_fouls": 12,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 10,
+      "away_on_target": 2,
+      "away_corners": 4,
+      "away_fouls": 10,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-25",
+    "team1": "Hull City",
+    "team2": "Brentford",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 2,
+      "home_corners": 5,
+      "home_fouls": 10,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 14,
+      "away_on_target": 6,
+      "away_corners": 6,
+      "away_fouls": 9,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-25",
+    "team1": "Liverpool",
+    "team2": "Brighton & Hove Albion",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 4,
+      "home_corners": 4,
+      "home_fouls": 13,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 17,
+      "away_on_target": 1,
+      "away_corners": 2,
+      "away_fouls": 9,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-25",
+    "team1": "Manchester United",
+    "team2": "AFC Bournemouth",
+    "score": {
+      "ft": [
+        0,
+        3
+      ],
+      "ht": [
+        0,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 17,
+      "home_on_target": 5,
+      "home_corners": 5,
+      "home_fouls": 13,
+      "home_yellow": 4,
+      "home_red": 0,
+      "away_shots": 10,
+      "away_on_target": 4,
+      "away_corners": 4,
+      "away_fouls": 17,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-25",
+    "team1": "Sunderland",
+    "team2": "Leeds United",
+    "score": {
+      "ft": [
+        0,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 15,
+      "home_on_target": 4,
+      "home_corners": 4,
+      "home_fouls": 10,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 11,
+      "away_on_target": 4,
+      "away_corners": 5,
+      "away_fouls": 14,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-31",
+    "team1": "AFC Bournemouth",
+    "team2": "Leeds United",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 11,
+      "home_on_target": 5,
+      "home_corners": 4,
+      "home_fouls": 12,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 10,
+      "away_on_target": 1,
+      "away_corners": 4,
+      "away_fouls": 15,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-31",
+    "team1": "Aston Villa",
+    "team2": "Fulham",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 16,
+      "home_on_target": 3,
+      "home_corners": 7,
+      "home_fouls": 7,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 14,
+      "away_on_target": 5,
+      "away_corners": 7,
+      "away_fouls": 12,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-31",
+    "team1": "Brentford",
+    "team2": "Nottingham Forest",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 7,
+      "home_on_target": 1,
+      "home_corners": 3,
+      "home_fouls": 6,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 15,
+      "away_on_target": 1,
+      "away_corners": 4,
+      "away_fouls": 17,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-31",
+    "team1": "Chelsea",
+    "team2": "Manchester United",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 19,
+      "home_on_target": 10,
+      "home_corners": 8,
+      "home_fouls": 8,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 5,
+      "away_corners": 7,
+      "away_fouls": 20,
+      "away_yellow": 6,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-31",
+    "team1": "Coventry City",
+    "team2": "Sunderland",
+    "score": {
+      "ft": [
+        3,
+        1
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 4,
+      "home_corners": 4,
+      "home_fouls": 16,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 17,
+      "away_on_target": 2,
+      "away_corners": 4,
+      "away_fouls": 9,
+      "away_yellow": 2,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-31",
+    "team1": "Hull City",
+    "team2": "Ipswich Town",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 9,
+      "home_on_target": 3,
+      "home_corners": 6,
+      "home_fouls": 13,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 15,
+      "away_on_target": 3,
+      "away_corners": 3,
+      "away_fouls": 12,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-31",
+    "team1": "Manchester City",
+    "team2": "Brighton & Hove Albion",
+    "score": {
+      "ft": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 21,
+      "home_on_target": 6,
+      "home_corners": 8,
+      "home_fouls": 9,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 7,
+      "away_on_target": 3,
+      "away_corners": 2,
+      "away_fouls": 13,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-10-31",
+    "team1": "Tottenham Hotspur",
+    "team2": "Crystal Palace",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 34,
+      "home_on_target": 9,
+      "home_corners": 19,
+      "home_fouls": 8,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 2,
+      "away_on_target": 1,
+      "away_corners": 0,
+      "away_fouls": 10,
+      "away_yellow": 1,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-01",
+    "team1": "Liverpool",
+    "team2": "Arsenal",
+    "score": {
+      "ft": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 17,
+      "home_on_target": 0,
+      "home_corners": 7,
+      "home_fouls": 18,
+      "home_yellow": 4,
+      "home_red": 0,
+      "away_shots": 10,
+      "away_on_target": 3,
+      "away_corners": 4,
+      "away_fouls": 10,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-02",
+    "team1": "Newcastle United",
+    "team2": "Everton",
+    "score": {
+      "ft": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 17,
+      "home_on_target": 2,
+      "home_corners": 4,
+      "home_fouls": 13,
+      "home_yellow": 4,
+      "home_red": 1,
+      "away_shots": 16,
+      "away_on_target": 5,
+      "away_corners": 5,
+      "away_fouls": 9,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-06",
+    "team1": "Everton",
+    "team2": "Coventry City",
+    "score": {
+      "ft": [
+        3,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 15,
+      "home_on_target": 7,
+      "home_corners": 2,
+      "home_fouls": 10,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 15,
+      "away_on_target": 4,
+      "away_corners": 2,
+      "away_fouls": 6,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-07",
+    "team1": "Arsenal",
+    "team2": "Hull City",
+    "score": {
+      "ft": [
+        1,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 21,
+      "home_on_target": 10,
+      "home_corners": 7,
+      "home_fouls": 6,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 7,
+      "away_on_target": 2,
+      "away_corners": 4,
+      "away_fouls": 15,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-07",
+    "team1": "Fulham",
+    "team2": "Newcastle United",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 11,
+      "home_on_target": 5,
+      "home_corners": 3,
+      "home_fouls": 9,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 9,
+      "away_on_target": 5,
+      "away_corners": 3,
+      "away_fouls": 13,
+      "away_yellow": 5,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-07",
+    "team1": "Leeds United",
+    "team2": "Tottenham Hotspur",
+    "score": {
+      "ft": [
+        1,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 16,
+      "home_on_target": 4,
+      "home_corners": 6,
+      "home_fouls": 11,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 7,
+      "away_on_target": 4,
+      "away_corners": 4,
+      "away_fouls": 16,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-07",
+    "team1": "Nottingham Forest",
+    "team2": "Manchester City",
+    "score": {
+      "ft": [
+        3,
+        1
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 11,
+      "home_on_target": 5,
+      "home_corners": 3,
+      "home_fouls": 13,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 4,
+      "away_corners": 7,
+      "away_fouls": 7,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-08",
+    "team1": "Brighton & Hove Albion",
+    "team2": "Brentford",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 20,
+      "home_on_target": 6,
+      "home_corners": 7,
+      "home_fouls": 11,
+      "home_yellow": 4,
+      "home_red": 0,
+      "away_shots": 5,
+      "away_on_target": 0,
+      "away_corners": 3,
+      "away_fouls": 7,
+      "away_yellow": 2,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-08",
+    "team1": "Crystal Palace",
+    "team2": "Liverpool",
+    "score": {
+      "ft": [
+        1,
+        3
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 19,
+      "home_on_target": 7,
+      "home_corners": 4,
+      "home_fouls": 10,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 20,
+      "away_on_target": 8,
+      "away_corners": 7,
+      "away_fouls": 18,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-08",
+    "team1": "Ipswich Town",
+    "team2": "AFC Bournemouth",
+    "score": {
+      "ft": [
+        1,
+        2
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 10,
+      "home_on_target": 2,
+      "home_corners": 2,
+      "home_fouls": 6,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 15,
+      "away_on_target": 4,
+      "away_corners": 7,
+      "away_fouls": 20,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-08",
+    "team1": "Manchester United",
+    "team2": "Aston Villa",
+    "score": {
+      "ft": [
+        4,
+        4
+      ],
+      "ht": [
+        2,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 26,
+      "home_on_target": 9,
+      "home_corners": 8,
+      "home_fouls": 18,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 6,
+      "away_corners": 1,
+      "away_fouls": 9,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-08",
+    "team1": "Sunderland",
+    "team2": "Chelsea",
+    "score": {
+      "ft": [
+        1,
+        0
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 9,
+      "home_on_target": 2,
+      "home_corners": 2,
+      "home_fouls": 17,
+      "home_yellow": 5,
+      "home_red": 0,
+      "away_shots": 10,
+      "away_on_target": 4,
+      "away_corners": 2,
+      "away_fouls": 8,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-21",
+    "team1": "AFC Bournemouth",
+    "team2": "Nottingham Forest",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 19,
+      "home_on_target": 7,
+      "home_corners": 6,
+      "home_fouls": 13,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 18,
+      "away_on_target": 1,
+      "away_corners": 4,
+      "away_fouls": 15,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-21",
+    "team1": "Aston Villa",
+    "team2": "Sunderland",
+    "score": {
+      "ft": [
+        0,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 19,
+      "home_on_target": 7,
+      "home_corners": 7,
+      "home_fouls": 15,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 7,
+      "away_on_target": 1,
+      "away_corners": 2,
+      "away_fouls": 20,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-21",
+    "team1": "Chelsea",
+    "team2": "Leeds United",
+    "score": {
+      "ft": [
+        1,
+        4
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 14,
+      "home_on_target": 3,
+      "home_corners": 3,
+      "home_fouls": 6,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 21,
+      "away_on_target": 8,
+      "away_corners": 2,
+      "away_fouls": 16,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-21",
+    "team1": "Coventry City",
+    "team2": "Crystal Palace",
+    "score": {
+      "ft": [
+        3,
+        2
+      ],
+      "ht": [
+        2,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 11,
+      "home_on_target": 7,
+      "home_corners": 4,
+      "home_fouls": 12,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 14,
+      "away_on_target": 5,
+      "away_corners": 6,
+      "away_fouls": 14,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-21",
+    "team1": "Manchester City",
+    "team2": "Fulham",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 15,
+      "home_on_target": 3,
+      "home_corners": 8,
+      "home_fouls": 8,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 5,
+      "away_on_target": 4,
+      "away_corners": 6,
+      "away_fouls": 11,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-21",
+    "team1": "Newcastle United",
+    "team2": "Arsenal",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 3,
+      "home_corners": 6,
+      "home_fouls": 20,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 13,
+      "away_on_target": 4,
+      "away_corners": 3,
+      "away_fouls": 7,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-21",
+    "team1": "Tottenham Hotspur",
+    "team2": "Ipswich Town",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 18,
+      "home_on_target": 9,
+      "home_corners": 8,
+      "home_fouls": 17,
+      "home_yellow": 4,
+      "home_red": 0,
+      "away_shots": 11,
+      "away_on_target": 3,
+      "away_corners": 6,
+      "away_fouls": 17,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-22",
+    "team1": "Hull City",
+    "team2": "Brighton & Hove Albion",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 11,
+      "home_on_target": 5,
+      "home_corners": 3,
+      "home_fouls": 7,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 15,
+      "away_on_target": 8,
+      "away_corners": 4,
+      "away_fouls": 17,
+      "away_yellow": 4,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-22",
+    "team1": "Liverpool",
+    "team2": "Manchester United",
+    "score": {
+      "ft": [
+        4,
+        0
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 28,
+      "home_on_target": 11,
+      "home_corners": 15,
+      "home_fouls": 15,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 10,
+      "away_on_target": 3,
+      "away_corners": 5,
+      "away_fouls": 7,
+      "away_yellow": 0,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-23",
+    "team1": "Brentford",
+    "team2": "Everton",
+    "score": {
+      "ft": [
+        4,
+        0
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 21,
+      "home_on_target": 7,
+      "home_corners": 6,
+      "home_fouls": 8,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 4,
+      "away_on_target": 2,
+      "away_corners": 3,
+      "away_fouls": 9,
+      "away_yellow": 1,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-27",
+    "team1": "Nottingham Forest",
+    "team2": "Chelsea",
+    "score": {
+      "ft": [
+        3,
+        2
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 10,
+      "home_on_target": 7,
+      "home_corners": 1,
+      "home_fouls": 15,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 9,
+      "away_on_target": 3,
+      "away_corners": 2,
+      "away_fouls": 11,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-28",
+    "team1": "Ipswich Town",
+    "team2": "Aston Villa",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        1,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 14,
+      "home_on_target": 5,
+      "home_corners": 4,
+      "home_fouls": 16,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 21,
+      "away_on_target": 8,
+      "away_corners": 7,
+      "away_fouls": 11,
+      "away_yellow": 5,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-28",
+    "team1": "Leeds United",
+    "team2": "Coventry City",
+    "score": {
+      "ft": [
+        3,
+        0
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 22,
+      "home_on_target": 6,
+      "home_corners": 9,
+      "home_fouls": 12,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 8,
+      "away_on_target": 3,
+      "away_corners": 3,
+      "away_fouls": 11,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-28",
+    "team1": "Manchester United",
+    "team2": "Brentford",
+    "score": {
+      "ft": [
+        0,
+        4
+      ],
+      "ht": [
+        0,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 25,
+      "home_on_target": 8,
+      "home_corners": 5,
+      "home_fouls": 9,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 4,
+      "away_corners": 5,
+      "away_fouls": 17,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-29",
+    "team1": "Arsenal",
+    "team2": "Manchester City",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 5,
+      "home_corners": 6,
+      "home_fouls": 18,
+      "home_yellow": 4,
+      "home_red": 0,
+      "away_shots": 15,
+      "away_on_target": 5,
+      "away_corners": 3,
+      "away_fouls": 14,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-29",
+    "team1": "Brighton & Hove Albion",
+    "team2": "Newcastle United",
+    "score": {
+      "ft": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 26,
+      "home_on_target": 8,
+      "home_corners": 3,
+      "home_fouls": 16,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 6,
+      "away_on_target": 2,
+      "away_corners": 5,
+      "away_fouls": 12,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-29",
+    "team1": "Crystal Palace",
+    "team2": "Hull City",
+    "score": {
+      "ft": [
+        2,
+        3
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 9,
+      "home_on_target": 4,
+      "home_corners": 5,
+      "home_fouls": 9,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 11,
+      "away_on_target": 5,
+      "away_corners": 5,
+      "away_fouls": 11,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-29",
+    "team1": "Everton",
+    "team2": "Liverpool",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 14,
+      "home_on_target": 4,
+      "home_corners": 5,
+      "home_fouls": 13,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 21,
+      "away_on_target": 3,
+      "away_corners": 9,
+      "away_fouls": 8,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-29",
+    "team1": "Fulham",
+    "team2": "AFC Bournemouth",
+    "score": {
+      "ft": [
+        1,
+        2
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 8,
+      "home_on_target": 3,
+      "home_corners": 3,
+      "home_fouls": 15,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 11,
+      "away_on_target": 6,
+      "away_corners": 2,
+      "away_fouls": 13,
+      "away_yellow": 5,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-11-29",
+    "team1": "Sunderland",
+    "team2": "Tottenham Hotspur",
+    "score": {
+      "ft": [
+        0,
+        2
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 7,
+      "home_on_target": 1,
+      "home_corners": 1,
+      "home_fouls": 10,
+      "home_yellow": 2,
+      "home_red": 1,
+      "away_shots": 10,
+      "away_on_target": 4,
+      "away_corners": 5,
+      "away_fouls": 13,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-01",
+    "team1": "Coventry City",
+    "team2": "Ipswich Town",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 21,
+      "home_on_target": 8,
+      "home_corners": 4,
+      "home_fouls": 8,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 13,
+      "away_on_target": 2,
+      "away_corners": 7,
+      "away_fouls": 13,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-02",
+    "team1": "AFC Bournemouth",
+    "team2": "Brighton & Hove Albion",
+    "score": {
+      "ft": [
+        0,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 4,
+      "home_corners": 1,
+      "home_fouls": 13,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 15,
+      "away_on_target": 3,
+      "away_corners": 7,
+      "away_fouls": 19,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-02",
+    "team1": "Aston Villa",
+    "team2": "Everton",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 14,
+      "home_on_target": 4,
+      "home_corners": 9,
+      "home_fouls": 9,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 14,
+      "away_on_target": 3,
+      "away_corners": 6,
+      "away_fouls": 9,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-02",
+    "team1": "Brentford",
+    "team2": "Arsenal",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 4,
+      "home_corners": 3,
+      "home_fouls": 8,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 17,
+      "away_on_target": 6,
+      "away_corners": 3,
+      "away_fouls": 11,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-02",
+    "team1": "Chelsea",
+    "team2": "Crystal Palace",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 24,
+      "home_on_target": 10,
+      "home_corners": 12,
+      "home_fouls": 4,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 9,
+      "away_on_target": 2,
+      "away_corners": 1,
+      "away_fouls": 12,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-02",
+    "team1": "Hull City",
+    "team2": "Nottingham Forest",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 17,
+      "home_on_target": 6,
+      "home_corners": 8,
+      "home_fouls": 11,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 4,
+      "away_corners": 2,
+      "away_fouls": 13,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-02",
+    "team1": "Liverpool",
+    "team2": "Sunderland",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 27,
+      "home_on_target": 7,
+      "home_corners": 10,
+      "home_fouls": 6,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 10,
+      "away_on_target": 2,
+      "away_corners": 2,
+      "away_fouls": 8,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-02",
+    "team1": "Manchester City",
+    "team2": "Leeds United",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 11,
+      "home_on_target": 3,
+      "home_corners": 5,
+      "home_fouls": 9,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 9,
+      "away_on_target": 1,
+      "away_corners": 5,
+      "away_fouls": 13,
+      "away_yellow": 0,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-02",
+    "team1": "Newcastle United",
+    "team2": "Manchester United",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 5,
+      "home_corners": 4,
+      "home_fouls": 15,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 13,
+      "away_on_target": 3,
+      "away_corners": 3,
+      "away_fouls": 11,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-03",
+    "team1": "Tottenham Hotspur",
+    "team2": "Fulham",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 12,
+      "home_on_target": 1,
+      "home_corners": 5,
+      "home_fouls": 15,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 9,
+      "away_on_target": 2,
+      "away_corners": 1,
+      "away_fouls": 8,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-05",
+    "team1": "AFC Bournemouth",
+    "team2": "Hull City",
+    "score": {
+      "ft": [
+        0,
+        2
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 24,
+      "home_on_target": 8,
+      "home_corners": 13,
+      "home_fouls": 10,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 6,
+      "away_on_target": 4,
+      "away_corners": 2,
+      "away_fouls": 9,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-05",
+    "team1": "Aston Villa",
+    "team2": "Crystal Palace",
+    "score": {
+      "ft": [
+        3,
+        3
+      ],
+      "ht": [
+        0,
+        3
+      ]
+    },
+    "stats": {
+      "home_shots": 22,
+      "home_on_target": 7,
+      "home_corners": 12,
+      "home_fouls": 9,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 5,
+      "away_on_target": 4,
+      "away_corners": 0,
+      "away_fouls": 12,
+      "away_yellow": 5,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-05",
+    "team1": "Brentford",
+    "team2": "Manchester City",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 14,
+      "home_on_target": 4,
+      "home_corners": 7,
+      "home_fouls": 19,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 17,
+      "away_on_target": 7,
+      "away_corners": 4,
+      "away_fouls": 15,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-05",
+    "team1": "Chelsea",
+    "team2": "Liverpool",
+    "score": {
+      "ft": [
+        3,
+        0
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 23,
+      "home_on_target": 10,
+      "home_corners": 7,
+      "home_fouls": 13,
+      "home_yellow": 4,
+      "home_red": 0,
+      "away_shots": 9,
+      "away_on_target": 2,
+      "away_corners": 3,
+      "away_fouls": 13,
+      "away_yellow": 5,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-05",
+    "team1": "Leeds United",
+    "team2": "Ipswich Town",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 10,
+      "home_on_target": 3,
+      "home_corners": 3,
+      "home_fouls": 14,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 6,
+      "away_on_target": 1,
+      "away_corners": 2,
+      "away_fouls": 12,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-05",
+    "team1": "Manchester United",
+    "team2": "Coventry City",
+    "score": {
+      "ft": [
+        3,
+        1
+      ],
+      "ht": [
+        3,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 25,
+      "home_on_target": 10,
+      "home_corners": 4,
+      "home_fouls": 14,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 10,
+      "away_on_target": 6,
+      "away_corners": 5,
+      "away_fouls": 10,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-05",
+    "team1": "Nottingham Forest",
+    "team2": "Brighton & Hove Albion",
+    "score": {
+      "ft": [
+        0,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 14,
+      "home_on_target": 2,
+      "home_corners": 5,
+      "home_fouls": 9,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 16,
+      "away_on_target": 1,
+      "away_corners": 4,
+      "away_fouls": 10,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-06",
+    "team1": "Everton",
+    "team2": "Fulham",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 20,
+      "home_on_target": 6,
+      "home_corners": 11,
+      "home_fouls": 5,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 15,
+      "away_on_target": 6,
+      "away_corners": 5,
+      "away_fouls": 12,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-06",
+    "team1": "Newcastle United",
+    "team2": "Sunderland",
+    "score": {
+      "ft": [
+        0,
+        1
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 20,
+      "home_on_target": 4,
+      "home_corners": 16,
+      "home_fouls": 13,
+      "home_yellow": 3,
+      "home_red": 1,
+      "away_shots": 5,
+      "away_on_target": 3,
+      "away_corners": 0,
+      "away_fouls": 16,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-06",
+    "team1": "Tottenham Hotspur",
+    "team2": "Arsenal",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 4,
+      "home_corners": 3,
+      "home_fouls": 16,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 10,
+      "away_on_target": 4,
+      "away_corners": 3,
+      "away_fouls": 12,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-12",
+    "team1": "Fulham",
+    "team2": "Brentford",
+    "score": {
+      "ft": [
+        0,
+        2
+      ],
+      "ht": [
+        0,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 22,
+      "home_on_target": 7,
+      "home_corners": 8,
+      "home_fouls": 13,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 13,
+      "away_on_target": 4,
+      "away_corners": 2,
+      "away_fouls": 9,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-12",
+    "team1": "Ipswich Town",
+    "team2": "Newcastle United",
+    "score": {
+      "ft": [
+        0,
+        3
+      ],
+      "ht": [
+        0,
+        3
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 2,
+      "home_corners": 5,
+      "home_fouls": 12,
+      "home_yellow": 4,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 3,
+      "away_corners": 4,
+      "away_fouls": 11,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-12",
+    "team1": "Liverpool",
+    "team2": "Leeds United",
+    "score": {
+      "ft": [
+        0,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 18,
+      "home_on_target": 7,
+      "home_corners": 9,
+      "home_fouls": 17,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 12,
+      "away_on_target": 1,
+      "away_corners": 3,
+      "away_fouls": 8,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-12",
+    "team1": "Manchester City",
+    "team2": "Chelsea",
+    "score": {
+      "ft": [
+        3,
+        3
+      ],
+      "ht": [
+        0,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 15,
+      "home_on_target": 6,
+      "home_corners": 13,
+      "home_fouls": 14,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 7,
+      "away_on_target": 3,
+      "away_corners": 5,
+      "away_fouls": 9,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-13",
+    "team1": "Arsenal",
+    "team2": "AFC Bournemouth",
+    "score": {
+      "ft": [
+        4,
+        1
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 8,
+      "home_corners": 5,
+      "home_fouls": 6,
+      "home_yellow": 0,
+      "home_red": 0,
+      "away_shots": 18,
+      "away_on_target": 3,
+      "away_corners": 6,
+      "away_fouls": 12,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-13",
+    "team1": "Brighton & Hove Albion",
+    "team2": "Everton",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 18,
+      "home_on_target": 6,
+      "home_corners": 1,
+      "home_fouls": 12,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 13,
+      "away_on_target": 3,
+      "away_corners": 6,
+      "away_fouls": 9,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-13",
+    "team1": "Coventry City",
+    "team2": "Aston Villa",
+    "score": {
+      "ft": [
+        0,
+        6
+      ],
+      "ht": [
+        0,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 14,
+      "home_on_target": 0,
+      "home_corners": 4,
+      "home_fouls": 11,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 17,
+      "away_on_target": 8,
+      "away_corners": 6,
+      "away_fouls": 10,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-13",
+    "team1": "Crystal Palace",
+    "team2": "Manchester United",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 9,
+      "home_on_target": 4,
+      "home_corners": 0,
+      "home_fouls": 10,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 25,
+      "away_on_target": 8,
+      "away_corners": 10,
+      "away_fouls": 11,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-13",
+    "team1": "Sunderland",
+    "team2": "Nottingham Forest",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 13,
+      "home_on_target": 3,
+      "home_corners": 3,
+      "home_fouls": 12,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 13,
+      "away_on_target": 5,
+      "away_corners": 2,
+      "away_fouls": 19,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-14",
+    "team1": "Hull City",
+    "team2": "Tottenham Hotspur",
+    "score": {
+      "ft": [
+        2,
+        0
+      ],
+      "ht": [
+        2,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 11,
+      "home_on_target": 5,
+      "home_corners": 5,
+      "home_fouls": 14,
+      "home_yellow": 4,
+      "home_red": 0,
+      "away_shots": 21,
+      "away_on_target": 6,
+      "away_corners": 12,
+      "away_fouls": 9,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-19",
+    "team1": "AFC Bournemouth",
+    "team2": "Coventry City",
+    "score": {
+      "ft": [
+        1,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 22,
+      "home_on_target": 8,
+      "home_corners": 14,
+      "home_fouls": 8,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 7,
+      "away_on_target": 3,
+      "away_corners": 3,
+      "away_fouls": 7,
+      "away_yellow": 1,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-19",
+    "team1": "Brentford",
+    "team2": "Newcastle United",
+    "score": {
+      "ft": [
+        1,
+        4
+      ],
+      "ht": [
+        1,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 16,
+      "home_on_target": 3,
+      "home_corners": 3,
+      "home_fouls": 8,
+      "home_yellow": 0,
+      "home_red": 1,
+      "away_shots": 19,
+      "away_on_target": 10,
+      "away_corners": 8,
+      "away_fouls": 7,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-19",
+    "team1": "Leeds United",
+    "team2": "Fulham",
+    "score": {
+      "ft": [
+        3,
+        0
+      ],
+      "ht": [
+        0,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 15,
+      "home_on_target": 7,
+      "home_corners": 5,
+      "home_fouls": 8,
+      "home_yellow": 3,
+      "home_red": 0,
+      "away_shots": 5,
+      "away_on_target": 2,
+      "away_corners": 1,
+      "away_fouls": 11,
+      "away_yellow": 3,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-19",
+    "team1": "Liverpool",
+    "team2": "Tottenham Hotspur",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 21,
+      "home_on_target": 7,
+      "home_corners": 7,
+      "home_fouls": 13,
+      "home_yellow": 4,
+      "home_red": 0,
+      "away_shots": 18,
+      "away_on_target": 7,
+      "away_corners": 5,
+      "away_fouls": 13,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-19",
+    "team1": "Manchester City",
+    "team2": "Hull City",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 25,
+      "home_on_target": 5,
+      "home_corners": 5,
+      "home_fouls": 11,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 6,
+      "away_on_target": 4,
+      "away_corners": 4,
+      "away_fouls": 8,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-20",
+    "team1": "Arsenal",
+    "team2": "Manchester United",
+    "score": {
+      "ft": [
+        3,
+        2
+      ],
+      "ht": [
+        2,
+        1
+      ]
+    },
+    "stats": {
+      "home_shots": 11,
+      "home_on_target": 6,
+      "home_corners": 4,
+      "home_fouls": 11,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 16,
+      "away_on_target": 6,
+      "away_corners": 6,
+      "away_fouls": 12,
+      "away_yellow": 4,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-20",
+    "team1": "Brighton & Hove Albion",
+    "team2": "Ipswich Town",
+    "score": {
+      "ft": [
+        4,
+        0
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 26,
+      "home_on_target": 9,
+      "home_corners": 12,
+      "home_fouls": 4,
+      "home_yellow": 1,
+      "home_red": 0,
+      "away_shots": 6,
+      "away_on_target": 4,
+      "away_corners": 1,
+      "away_fouls": 6,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-20",
+    "team1": "Nottingham Forest",
+    "team2": "Everton",
+    "score": {
+      "ft": [
+        2,
+        1
+      ],
+      "ht": [
+        1,
+        0
+      ]
+    },
+    "stats": {
+      "home_shots": 18,
+      "home_on_target": 5,
+      "home_corners": 4,
+      "home_fouls": 15,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 8,
+      "away_on_target": 3,
+      "away_corners": 3,
+      "away_fouls": 12,
+      "away_yellow": 3,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-20",
+    "team1": "Sunderland",
+    "team2": "Crystal Palace",
+    "score": {
+      "ft": [
+        2,
+        2
+      ],
+      "ht": [
+        0,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 16,
+      "home_on_target": 5,
+      "home_corners": 7,
+      "home_fouls": 14,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 7,
+      "away_on_target": 4,
+      "away_corners": 2,
+      "away_fouls": 14,
+      "away_yellow": 2,
+      "away_red": 0
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-21",
+    "team1": "Chelsea",
+    "team2": "Aston Villa",
+    "score": {
+      "ft": [
+        0,
+        2
+      ],
+      "ht": [
+        0,
+        2
+      ]
+    },
+    "stats": {
+      "home_shots": 19,
+      "home_on_target": 5,
+      "home_corners": 8,
+      "home_fouls": 12,
+      "home_yellow": 2,
+      "home_red": 0,
+      "away_shots": 8,
+      "away_on_target": 3,
+      "away_corners": 0,
+      "away_fouls": 24,
+      "away_yellow": 5,
+      "away_red": 1
+    },
+    "source": "Football-Data"
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Aston Villa",
+    "team2": "Leeds United",
+    "score": {
+      "ft": [
+        2,
+        0
+      ]
+    },
+    "source": "Premier League"
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Everton",
+    "team2": "Sunderland",
+    "score": {
+      "ft": [
+        0,
+        2
+      ]
+    },
+    "source": "Premier League"
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Fulham",
+    "team2": "Brighton & Hove Albion",
+    "score": {
+      "ft": [
+        0,
+        4
+      ]
+    },
+    "source": "Premier League"
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Hull City",
+    "team2": "Liverpool",
+    "score": {
+      "ft": [
+        1,
+        1
+      ]
+    },
+    "source": "Premier League"
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Ipswich Town",
+    "team2": "Brentford",
+    "score": {
+      "ft": [
+        0,
+        0
+      ]
+    },
+    "source": "Premier League"
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Newcastle United",
+    "team2": "Manchester City",
+    "score": {
+      "ft": [
+        1,
+        2
+      ]
+    },
+    "source": "Premier League"
+  },
+  {
+    "date": "2026-12-26",
+    "team1": "Tottenham Hotspur",
+    "team2": "AFC Bournemouth",
+    "score": {
+      "ft": [
+        1,
+        0
+      ]
+    },
+    "source": "Premier League"
+  },
+  {
+    "date": "2026-12-27",
+    "team1": "Coventry City",
+    "team2": "Chelsea",
+    "score": {
+      "ft": [
+        1,
+        3
+      ]
+    },
+    "source": "Premier League"
+  },
+  {
+    "date": "2026-12-27",
+    "team1": "Crystal Palace",
+    "team2": "Arsenal",
+    "score": {
+      "ft": [
+        1,
+        1
+      ]
+    },
+    "source": "Premier League"
+  },
+  {
+    "date": "2026-12-27",
+    "team1": "Manchester United",
+    "team2": "Nottingham Forest",
+    "score": {
+      "ft": [
+        2,
+        0
+      ]
+    },
+    "source": "Premier League"
+  }
+]

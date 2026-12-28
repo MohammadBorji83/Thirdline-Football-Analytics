@@ -1,0 +1,119 @@
+{
+  "start": "2016-12-28",
+  "as_of": "2026-12-28",
+  "complete_seasons": [
+    "2016-17",
+    "2017-18",
+    "2018-19",
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+  ],
+  "sources": {
+    "2016-17": "https://www.football-data.co.uk/mmz4281/1617/E0.csv",
+    "2017-18": "https://www.football-data.co.uk/mmz4281/1718/E0.csv",
+    "2018-19": "https://www.football-data.co.uk/mmz4281/1819/E0.csv",
+    "2019-20": "https://www.football-data.co.uk/mmz4281/1920/E0.csv",
+    "2020-21": "https://www.football-data.co.uk/mmz4281/2021/E0.csv",
+    "2021-22": "https://www.football-data.co.uk/mmz4281/2122/E0.csv",
+    "2022-23": "https://www.football-data.co.uk/mmz4281/2223/E0.csv",
+    "2023-24": "https://www.football-data.co.uk/mmz4281/2324/E0.csv",
+    "2024-25": "https://www.football-data.co.uk/mmz4281/2425/E0.csv",
+    "2025-26": "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
+    "2026-27": "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
+  },
+  "supplement": "https://fantasy.premierleague.com/api/fixtures/",
+  "events": [
+    {
+      "action": "cache",
+      "season": "2016-17",
+      "detail": 380
+    },
+    {
+      "action": "cache",
+      "season": "2017-18",
+      "detail": 380
+    },
+    {
+      "action": "cache",
+      "season": "2018-19",
+      "detail": 380
+    },
+    {
+      "action": "cache",
+      "season": "2019-20",
+      "detail": 380
+    },
+    {
+      "action": "cache",
+      "season": "2020-21",
+      "detail": 380
+    },
+    {
+      "action": "cache",
+      "season": "2021-22",
+      "detail": 380
+    },
+    {
+      "action": "cache",
+      "season": "2022-23",
+      "detail": 380
+    },
+    {
+      "action": "cache",
+      "season": "2023-24",
+      "detail": 380
+    },
+    {
+      "action": "cache",
+      "season": "2024-25",
+      "detail": 380
+    },
+    {
+      "action": "cache",
+      "season": "2025-26",
+      "detail": 380
+    },
+    {
+      "action": "archive",
+      "season": "2026-27",
+      "detail": 160
+    },
+    {
+      "action": "supplement",
+      "season": "2026-27",
+      "detail": 10
+    },
+    {
+      "action": "saved",
+      "season": "2026-27",
+      "detail": 170
+    }
+  ],
+  "status": "complete",
+  "rows": {
+    "matches": 3791,
+    "matches_complete_seasons": 3800,
+    "standings": 220,
+    "season_summary": 11,
+    "clubs": 35,
+    "home_away": 70,
+    "head_to_head": 990,
+    "team_matches": 7582,
+    "features": 3791,
+    "clusters": 200,
+    "cluster_profiles": 4,
+    "backtest": 380,
+    "model_metrics": 2,
+    "quality_issues": 1
+  },
+  "last_match": "2026-12-27",
+  "first_match": "2016-12-28",
+  "teams": 35,
+  "missing_detail": 10,
+  "warnings": []
+}

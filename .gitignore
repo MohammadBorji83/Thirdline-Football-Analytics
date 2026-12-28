@@ -20,8 +20,4 @@
 *.sqlite
 *.sqlite3
 *.db
-data/raw/
-data/processed/
-data/last_run.json
-frontend/worker/agent.json
-frontend/public/crests/
+!data/processed/football.sqlite
