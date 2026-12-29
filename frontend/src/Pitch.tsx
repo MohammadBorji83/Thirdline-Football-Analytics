@@ -1,120 +1,150 @@
-import { useLayoutEffect, useRef, useState, type PointerEvent } from 'react'
+import { useLayoutEffect, useRef, useState, type PointerEvent, type CSSProperties } from 'react'
 import gsap from 'gsap'
 import { Crosshair, RotateCcw } from 'lucide-react'
 import { useLocale } from './locale'
 
-type Side = -1 | 1
+type Point = { x: number; y: number }
+// All coordinates use the 760 × 642 viewBox of the stadium and goal.
+const spot = { x: 380, y: 500 }
+const initial = { x: 574, y: 202 }
+const constrain = (x: number, y: number): Point => ({
+  x: Math.max(138, Math.min(622, x)),
+  y: Math.max(182, Math.min(297, y)),
+})
+
+function randomShot(previous: Point) {
+  // Change lanes on consecutive taps and vary the height inside the net.
+  const lane = Math.min(2, Math.floor((previous.x - 138) / 162))
+  const next = (lane + 1 + Math.floor(Math.random() * 2)) % 3
+  return { x: 146 + next * 162 + Math.random() * 144, y: 182 + Math.random() * 115 }
+}
+function path(target: Point, p: number) {
+  const lift = 4 * p * (1 - p)
+  return {
+    x: spot.x + (target.x - spot.x) * (p - 0.085 * lift),
+    y: spot.y + (target.y - spot.y) * p - 54 * lift,
+  }
+}
+
 export function Pitch({ finished, onFinish }: { finished: boolean; onFinish: (v: boolean) => void }) {
   const { t, fa } = useLocale()
-  const stage = useRef<HTMLDivElement>(null),
-    ball = useRef<HTMLButtonElement>(null)
-  const [aim, setAim] = useState<Side>(1),
-    [flying, setFlying] = useState(false)
-  const drag = useRef<{ x: number; y: number; id: number } | null>(null)
+  const stage = useRef<HTMLDivElement>(null)
+  const ball = useRef<HTMLButtonElement>(null)
+  const net = useRef<HTMLImageElement>(null)
+  const [aim, setAim] = useState(initial)
+  const [flying, setFlying] = useState(false)
+  const drag = useRef<(Point & { id: number }) | null>(null)
   const motion = useRef<gsap.core.Timeline | null>(null)
+  const previous = useRef(initial)
+  const keyboardAim = useRef(false)
   const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
-  function reset() {
+
+  function position(clientX: number, clientY: number) {
+    const r = stage.current!.getBoundingClientRect()
+    return { x: (760 * (clientX - r.left)) / r.width, y: (642 * (clientY - r.top)) / r.height }
+  }
+  function aimDrag(e: PointerEvent) {
+    const start = drag.current!
+    const dx = e.clientX - start.x,
+      dy = e.clientY - start.y
+    if (Math.hypot(dx, dy) < 6) return null
+    const p = position(e.clientX, e.clientY)
+    if (p.y <= 332) return constrain(p.x, p.y)
+    // A short swipe still reaches the net.
+    const scale = 760 / stage.current!.getBoundingClientRect().width
+    return constrain(spot.x + dx * scale * 1.65, 297 + dy * scale * 0.67)
+  }
+
+  useLayoutEffect(() => {
+    if (finished) return
+    const el = ball.current!
+    const goal = net.current!
+    const returning = motion.current !== null
     motion.current?.kill()
-    onFinish(false)
-    setFlying(false)
-    gsap.to(ball.current, {
+    gsap.set(goal, { clearProps: 'transform,transformOrigin' })
+    gsap.to(el, {
       xPercent: 0,
       yPercent: 0,
       scale: 1,
       rotation: 0,
-      duration: reduced() ? 0 : 0.45,
-      ease: 'power3.out',
+      duration: returning && !reduced() ? 0.32 : 0,
+      ease: 'power2.out',
+      overwrite: true,
     })
-  }
-  useLayoutEffect(() => {
-    if (!finished && !flying) reset()
+    return () => {
+      gsap.killTweensOf(el)
+    }
   }, [finished])
   useLayoutEffect(
     () => () => {
       motion.current?.kill()
-      gsap.killTweensOf(ball.current)
     },
     [],
   )
-  function shoot(side: Side) {
-    if (flying) return
-    if (finished) {
-      reset()
-      return
-    }
-    setAim(side)
+
+  function shoot(target: Point) {
+    if (flying || finished) return
+    const el = ball.current!
+    const quiet = reduced()
+    keyboardAim.current = false
+    previous.current = target
+    setAim(target)
     setFlying(true)
-    const el = ball.current!,
-      rise = (-293 / 126) * 100,
-      across = (207 / 126) * 100 * side
     gsap.killTweensOf(el)
-    const fromX = Number(gsap.getProperty(el, 'xPercent')),
-      fromY = Number(gsap.getProperty(el, 'yPercent'))
-    const v = { p: 0 }
+    gsap.set(el, { xPercent: 0, yPercent: 0, rotation: 0, scale: 1 })
     const move = gsap.quickSetter(el, 'css')
-    const tl = gsap.timeline({
-      onComplete() {
-        setFlying(false)
-        onFinish(true)
-      },
-    })
+    const spin = target.x < spot.x ? -510 : 510
+    const progress = { p: 0 }
+    const tl = gsap.timeline()
     motion.current = tl
-    tl.to(v, {
+    tl.to(progress, {
       p: 1,
-      duration: reduced() ? 0.06 : 0.64,
+      duration: quiet ? 0.04 : 0.58 + Math.abs(target.x - 380) * 0.0004,
       ease: 'power1.out',
       onUpdate() {
-        const p = v.p
+        const p = progress.p
+        const point = path(target, p)
         move({
-          xPercent: fromX + (across - fromX) * p - 45 * side * p * (1 - p),
-          yPercent: fromY + (rise - fromY) * p - 179 * p * (1 - p),
-          rotation: p * side * 535,
+          xPercent: ((point.x - spot.x) * 100) / 126,
+          yPercent: ((point.y - spot.y) * 100) / 126,
+          rotation: p * spin,
           scale: 1 - 0.63 * p,
         })
       },
     })
-    if (!reduced()) {
-      tl.to(
-        stage.current!.querySelector('.net'),
-        {
-          scaleX: 1.027,
-          scaleY: 1.05,
-          transformOrigin: side === 1 ? '35% 36%' : '65% 36%',
-          duration: 0.11,
-          yoyo: true,
-          repeat: 1,
-        },
-        '-=0.06',
-      )
-      tl.to(el, { rotation: side * 560, scale: 0.42, duration: 0.19, ease: 'back.out(2)' }, '<')
+    tl.call(() => {
+      setFlying(false)
+      onFinish(true)
+    })
+    if (!quiet) {
+      tl.to(net.current, {
+        scaleX: 1.021,
+        scaleY: 1.042,
+        transformOrigin: 100 - target.x / 7.6 + '% ' + (target.y < 238 ? '52%' : '22%'),
+        duration: 0.12,
+        repeat: 1,
+        yoyo: true,
+        ease: 'power1.out',
+      })
+      tl.to(el, { scale: 0.42, rotation: spin * 1.08, duration: 0.23, ease: 'back.out(2)' }, '<')
     }
-  }
-  function offset(e: PointerEvent) {
-    const pos = drag.current!,
-      s = 760 / stage.current!.getBoundingClientRect().width
-    return { x: (e.clientX - pos.x) * s, y: (e.clientY - pos.y) * s }
+    tl.call(() => onFinish(false), [], '+=2.05')
   }
   const status = flying
-    ? t('Shot in flight', 'شوت در مسیر دروازه')
+    ? t('Shot in flight', 'توپ در حال حرکت')
     : finished
-      ? aim === 1
-        ? t('Goal  /  Top right', 'گل  /  گوشهٔ راست')
-        : t('Goal  /  Top left', 'گل  /  گوشهٔ چپ')
-      : t('Tap a corner or drag the ball', 'گوشهٔ دروازه را لمس کن یا توپ را بکش')
+      ? t('Shoot again', 'شوت دوباره')
+      : t('Tap the ball or aim anywhere in the goal', 'روی توپ بزن یا هر جای دروازه رو نشونه بگیر')
+  const keys: Record<string, Point> = {
+    ArrowLeft: { x: -76, y: 0 },
+    ArrowRight: { x: 76, y: 0 },
+    ArrowUp: { x: 0, y: -34 },
+    ArrowDown: { x: 0, y: 34 },
+  }
   return (
-    <div
-      dir="ltr"
-      className={'pitch ' + (finished ? 'scored ' : '') + (flying ? 'flying' : '')}
-      ref={stage}
-      onPointerMove={(e) => {
-        if (!drag.current && !flying && !finished && e.pointerType === 'mouse') {
-          const r = e.currentTarget.getBoundingClientRect()
-          setAim(e.clientX < r.left + r.width / 2 ? -1 : 1)
-        }
-      }}
-    >
+    <div dir="ltr" className={'pitch ' + (finished ? 'scored ' : flying ? 'flying' : '')} ref={stage}>
       <img className="scene" src="./stadium.svg" alt="" draggable="false" />
-      <img className="scene net" src="./goal.svg" alt="" draggable="false" />
+      <img className="scene net" ref={net} src="./goal.svg" alt="" draggable="false" />
       <img className="scene marker" src="./spot.svg" alt="" draggable="false" />
       <span className="distance">{t('7.32 M', '۷٫۳۲ متر')}</span>
       <div className="spotLabel" dir={fa ? 'rtl' : 'ltr'}>
@@ -122,13 +152,14 @@ export function Pitch({ finished, onFinish }: { finished: boolean; onFinish: (v:
         {t('Penalty spot', 'نقطه پنالتی')}
       </div>
       <svg className="scene arc" viewBox="0 0 760 642" aria-hidden="true">
-        {Array.from({ length: 29 }, (_, i) => {
+        {Array.from({ length: 27 }, (_, i) => {
           const u = (i + 1) / 30
+          const pt = path(aim, u)
           return (
             <circle
               key={i}
-              cx={380 + aim * (45 * u + 162 * u * u)}
-              cy={500 - 530 * u + 237 * u * u}
+              cx={pt.x}
+              cy={pt.y}
               r={i % 3 === 2 ? 3 : 1.65}
               fill="#c3f652"
               opacity={0.3 + 0.67 * u}
@@ -136,75 +167,105 @@ export function Pitch({ finished, onFinish }: { finished: boolean; onFinish: (v:
           )
         })}
       </svg>
-      {([-1, 1] as const).map((side) => (
-        <button
-          type="button"
-          className={'target ' + (side === aim ? 'selected' : '')}
-          key={side}
-          style={{ left: (380 + 207 * side) / 7.6 + '%' }}
-          onClick={() => shoot(side)}
-          onFocus={() => !finished && !flying && setAim(side)}
-          aria-label={
-            side === 1
-              ? t('Shoot top right', 'شوت به گوشهٔ راست')
-              : t('Shoot top left', 'شوت به گوشهٔ چپ')
-          }
-          disabled={flying || finished}
-        >
-          <Crosshair />
-        </button>
-      ))}
+      <button
+        className="goalArea"
+        type="button"
+        disabled={flying || finished}
+        aria-label={t('Shoot at the target', 'شوت به نقطهٔ هدف')}
+        onPointerMove={(e) => {
+          if (e.pointerType !== 'mouse' || flying || finished || drag.current) return
+          const p = position(e.clientX, e.clientY)
+          setAim(constrain(p.x, p.y))
+        }}
+        onClick={(e) => {
+          if (drag.current) return
+          const p = position(e.clientX, e.clientY)
+          shoot(e.detail === 0 ? aim : constrain(p.x, p.y))
+        }}
+      />
+      <span
+        aria-hidden="true"
+        className="target selected"
+        style={{ left: aim.x / 7.6 + '%', top: aim.y / 6.42 + '%' }}
+      >
+        <Crosshair />
+      </span>
       <div className="shadowBall" />
       <button
-        type="button"
         ref={ball}
+        type="button"
         className="football"
         aria-label={t(
-          'Shoot the ball. Use left or right arrow to aim.',
-          'شوت به دروازه با کلیدهای چپ یا راست',
+          'Shoot. Use arrow keys to aim and Enter to kick.',
+          'با کلیدهای جهت نشانه بگیر و با اینتر شوت کن',
         )}
-        onClick={(e) => {
-          if (e.detail === 0) shoot(aim)
-        }}
+        aria-disabled={flying || finished}
         onKeyDown={(e) => {
-          if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-            e.preventDefault()
-            shoot(e.key === 'ArrowLeft' ? -1 : 1)
-          }
+          if (flying || finished || !Object.hasOwn(keys, e.key)) return
+          e.preventDefault()
+          keyboardAim.current = true
+          const d = keys[e.key]
+          setAim((a) => constrain(a.x + d.x, a.y + d.y))
+        }}
+        onClick={(e) => {
+          if (e.detail === 0) shoot(keyboardAim.current ? aim : randomShot(previous.current))
         }}
         onPointerDown={(e) => {
-          if (flying || e.button !== 0 || drag.current) return
+          if (flying || finished || e.button !== 0 || drag.current) return
           e.currentTarget.setPointerCapture(e.pointerId)
-          drag.current = { x: e.clientX, y: e.clientY, id: e.pointerId }
-          gsap.killTweensOf(e.currentTarget)
+          drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY }
         }}
         onPointerMove={(e) => {
-          if (drag.current?.id !== e.pointerId || finished) return
-          const { x, y } = offset(e)
-          if (Math.abs(x) > 5) setAim(x > 0 ? 1 : -1)
-          gsap.set(ball.current, {
-            xPercent: Math.max(-90, Math.min(90, x * 0.48)),
-            yPercent: Math.max(-93, Math.min(18, y * 0.42)),
-            rotation: x * 0.25,
-          })
+          if (drag.current?.id !== e.pointerId) return
+          const p = aimDrag(e)
+          if (p) setAim(p)
         }}
         onPointerUp={(e) => {
           if (drag.current?.id !== e.pointerId) return
-          const { x } = offset(e)
+          const target = aimDrag(e)
           drag.current = null
-          shoot(Math.abs(x) < 8 ? aim : x > 0 ? 1 : -1)
+          shoot(target ?? randomShot(previous.current))
+        }}
+        onLostPointerCapture={(e) => {
+          if (drag.current?.id === e.pointerId) drag.current = null
         }}
         onPointerCancel={() => {
           drag.current = null
-          reset()
         }}
       >
         <img alt="" src="./ball.svg" draggable="false" />
       </button>
-      <div className="pitchHint" role="status">
+      {finished && (
+        <div className="celebration" aria-hidden="true">
+          <div className="impact" style={{ left: aim.x / 7.6 + '%', top: aim.y / 6.42 + '%' }} />
+          <div className="goalShout" lang="en" dir="ltr">
+            GOALLLLL<span>!!!!!!!!!!!!!!!!</span>
+          </div>
+          {Array.from({ length: 30 }, (_, i) => {
+            const angle = (i * 137.5 * Math.PI) / 180
+            const size = 19 + (i % 6) * 4
+            return (
+              <i
+                key={i}
+                style={
+                  {
+                    '--dx': Math.cos(angle) * size + 'cqw',
+                    '--dy': Math.sin(angle) * size - 10 + 'cqw',
+                    '--delay': (i % 5) * 24 + 'ms',
+                    '--spin': (i % 2 ? 1 : -1) * (240 + i * 19) + 'deg',
+                  } as CSSProperties
+                }
+              />
+            )
+          })}
+        </div>
+      )}
+      <div className="pitchHint" role="status" dir={fa ? 'rtl' : 'ltr'}>
         {finished ? (
-          <button onClick={reset}>
-            {status} <RotateCcw size={15} />
+          <button onClick={() => onFinish(false)}>
+            <span className="sr-only">{t('Goal!', 'گل!')}</span>
+            {status}
+            <RotateCcw size={15} />
           </button>
         ) : (
           status
